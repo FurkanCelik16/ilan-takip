@@ -24,7 +24,7 @@ if [[ -z "$(git status --porcelain -- data/raw/kariyer_kapisi)" ]]; then
   exit 0
 fi
 
-yeni=$(git status --porcelain -- data/raw/kariyer_kapisi | wc -l | tr -d ' ')
+yeni=$(git status --porcelain --untracked-files=all -- data/raw/kariyer_kapisi | wc -l | tr -d ' ')
 git add data/raw/kariyer_kapisi
 git commit -q -m "chore: Kariyer Kapısı'ndan $yeni yeni ham ilan [$(date '+%Y-%m-%d %H:%M')]"
 git push -q origin main
