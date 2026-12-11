@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Kariyer Kapısı taraması: her gün 08:30 ve 17:30 (Actions'taki 09:00 / 18:00 işinden önce).
+  Mac o saatte uykudaysa iş uyanınca çalışır; kapalıysa o tur atlanır.
+  Kurulum: scripts/mac/kur.sh
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.furkan.ilan-takip.kk</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>__REPO__/scripts/mac/kk_guncelle.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>8</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>17</integer><key>Minute</key><integer>30</integer></dict>
+  </array>
+  <key>StandardOutPath</key>
+  <string>__REPO__/logs/kk.log</string>
+  <key>StandardErrorPath</key>
+  <string>__REPO__/logs/kk.log</string>
+</dict>
+</plist>
