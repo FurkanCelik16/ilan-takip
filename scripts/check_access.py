@@ -27,16 +27,18 @@ HEDEFLER = [
     ("Resmî Gazete ilan PDF", "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-10.pdf"),
     ("Kariyer Kapısı ana sayfa", "https://kariyerkapisi.gov.tr/"),
     ("Kariyer Kapısı ilan detay", "https://kariyerkapisi.gov.tr/IlanDetay?i=5f3773b0-4c3d-403d-9194-f5878d185959"),
-    ("Kariyer Kapısı işe alım", "https://isealimkariyerkapisi.cbiko.gov.tr/"),
     ("İŞKUR ana sayfa", "https://www.iskur.gov.tr/"),
     ("İŞKUR ilan PDF", "https://www.iskur.gov.tr/medya/ztvpneu2/isper-13112026.pdf"),
     ("İŞKUR e-Şube ilan", "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009876733"),
 ]
 
+# Yalnız gerçek engel/meydan okuma sayfalarına özgü ifadeler. "bot", "captcha",
+# "cloudflare" gibi genel kelimeler normal sayfalarda da geçtiği için kullanılmıyor
+# (border-bottom, arama formundaki reCAPTCHA, cdnjs.cloudflare.com).
 ENGEL_IZLERI = [
-    "cf-chl", "cloudflare", "captcha", "access denied", "request rejected",
-    "erişim engellendi", "the requested url was rejected", "incapsula", "akamai",
-    "forbidden", "bot",
+    "cf-chl", "just a moment...", "attention required", "access denied",
+    "request rejected", "the requested url was rejected", "incapsula incident",
+    "erişim engellendi", "erişiminiz engellenmiştir",
 ]
 
 
