@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bilgisayar Mühendisi Kamu Alımları 2026 | KPSS İlanları</title>
+  <meta name="description" content="Bilgisayar mühendisliği mezunlarının başvurabileceği kamu iş ilanları: KPSS'li ve KPSS'siz alımlar, yeni mezun ilanları, sözleşmeli bilişim personeli (SBP) ve araştırma görevlisi alımları. Son başvuru tarihine göre süzün.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 py-5">
+      <h1 class="text-xl sm:text-2xl font-bold text-slate-900">Bilgisayar Mühendisi Kamu Alımları 2026</h1>
+      <p class="text-sm text-slate-500 mt-1">
+        Bilgisayar mühendisliği mezunlarının başvurabileceği kamu ilanları.
+        <span id="guncelleme"></span>
+      </p>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-5 space-y-5">
+    <!-- Özet kartları: tıklanınca kategori seçer -->
+    <section id="kartlar" class="grid grid-cols-2 lg:grid-cols-4 gap-3" aria-label="Özet"></section>
+
+    <!-- Filtreler -->
+    <section class="bg-white rounded-xl border border-slate-200 p-4 space-y-4" aria-label="Filtreler">
+      <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <label class="block">
+          <span class="filtre-baslik">Ara</span>
+          <input id="ara" type="search" placeholder="Şehir, kurum veya unvan" class="girdi">
+        </label>
+
+        <div>
+          <span class="filtre-baslik">Başvuru durumu</span>
+          <div class="segment" data-filtre="durum">
+            <button data-deger="hepsi">Tümü</button>
+            <button data-deger="acik">Açık ve yakında</button>
+            <button data-deger="kapandi">Kapananlar</button>
+          </div>
+        </div>
+
+        <div>
+          <span class="filtre-baslik">Mezuniyet</span>
+          <div class="segment" data-filtre="havuz">
+            <button data-deger="hepsi">Tümü</button>
+            <button data-deger="sadece_bm">Sadece Bilgisayar Müh.</button>
+            <button data-deger="ortak_havuz">Ortak havuz</button>
+          </div>
+        </div>
+
+        <div>
+          <span class="filtre-baslik">KPSS</span>
+          <div class="flex items-center gap-2">
+            <input id="puan" type="number" inputmode="decimal" min="0" max="100" step="0.01"
+                   placeholder="Puanım" class="girdi w-28" aria-label="KPSS puanım">
+            <label class="flex items-center gap-1.5 text-sm whitespace-nowrap cursor-pointer">
+              <input id="kpsssiz" type="checkbox" class="rounded border-slate-300">
+              KPSS şartı olmayanlar
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-100">
+        <div class="segment" data-filtre="kategori" role="tablist">
+          <button data-deger="hepsi">Tüm kategoriler</button>
+          <button data-deger="deneyimsiz">Yeni mezun</button>
+          <button data-deger="deneyimli">Deneyim isteyen</button>
+          <button data-deger="yl_akademik">Yüksek lisans / akademik</button>
+        </div>
+        <label class="flex items-center gap-2 text-sm">
+          <span class="text-slate-500">Sırala:</span>
+          <select id="sirala" class="girdi w-auto py-1.5">
+            <option value="yayim">En yeni ilan</option>
+            <option value="bitis">Son başvuru tarihi</option>
+            <option value="adet">Kontenjan</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <p id="sonuc-ozet" class="text-sm text-slate-500" aria-live="polite"></p>
+
+    <!-- Masaüstü tablo -->
+    <div class="hidden md:block bg-white rounded-xl border border-slate-200 overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead class="bg-slate-50 text-left text-xs uppercase tracking-wide text-slate-500">
+          <tr>
+            <th class="px-3 py-2.5">Durum</th>
+            <th class="px-3 py-2.5">Kurum / Yer</th>
+            <th class="px-3 py-2.5">Unvan</th>
+            <th class="px-3 py-2.5 text-right">Adet</th>
+            <th class="px-3 py-2.5">Başvuru</th>
+            <th class="px-3 py-2.5">KPSS / Şartlar</th>
+            <th class="px-3 py-2.5">Kaynak</th>
+          </tr>
+        </thead>
+        <tbody id="tablo" class="divide-y divide-slate-100"></tbody>
+      </table>
+    </div>
+
+    <!-- Mobil kartlar -->
+    <div id="liste" class="md:hidden space-y-3"></div>
+
+    <p id="bos" class="hidden text-center text-slate-500 py-10">Bu filtrelere uyan ilan yok.</p>
+  </main>
+
+  <footer class="max-w-7xl mx-auto px-4 py-8 text-xs text-slate-400">
+    Bilgiler resmî ilanlardan derlenmiştir. Başvurmadan önce ilan metnini kaynaktan kontrol edin.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
