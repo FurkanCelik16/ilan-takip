@@ -30,6 +30,11 @@ HEDEFLER = [
     ("İŞKUR ana sayfa", "https://www.iskur.gov.tr/"),
     ("İŞKUR ilan PDF", "https://www.iskur.gov.tr/medya/ztvpneu2/isper-13112026.pdf"),
     ("İŞKUR e-Şube ilan", "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009876733"),
+    # Kariyer Kapısı sayfaları içeriği bu API'den JS ile çeker
+    ("Kariyer Kapısı API: ilan listesi", "https://api.kariyerkapisi.gov.tr/api/ilan/GetIseAlimPage",
+     {"krM_ID": 0, "searchText": "", "il": "0", "ilanTuru": "0"}),
+    ("Kariyer Kapısı API: ilan detay", "https://api.kariyerkapisi.gov.tr/api/ilan/GetIlanPreviewPublic",
+     {"ilanGuid": "5f3773b0-4c3d-403d-9194-f5878d185959"}),
 ]
 
 # Yalnız gerçek engel/meydan okuma sayfalarına özgü ifadeler. "bot", "captcha",
@@ -42,8 +47,13 @@ ENGEL_IZLERI = [
 ]
 
 
-def kontrol(ad: str, url: str) -> dict:
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "tr-TR,tr;q=0.9"})
+def kontrol(ad: str, url: str, govde_json: dict | None = None) -> dict:
+    headers = {"User-Agent": UA, "Accept-Language": "tr-TR,tr;q=0.9"}
+    data = None
+    if govde_json is not None:  # JSON POST (API uç noktaları)
+        data = json.dumps(govde_json).encode()
+        headers.update({"Content-Type": "application/json", "Origin": "https://kariyerkapisi.gov.tr"})
+    req = urllib.request.Request(url, data=data, headers=headers)
     t0 = time.time()
     sonuc = {"ad": ad, "url": url}
     try:
@@ -87,8 +97,8 @@ def konum() -> str:
 def main() -> int:
     print(f"Çıkış IP'si: {konum()}\n")
     basarili = 0
-    for ad, url in HEDEFLER:
-        s = kontrol(ad, url)
+    for ad, url, *govde in HEDEFLER:
+        s = kontrol(ad, url, *govde)
         ok = s["durum"] == 200 and s.get("boyut", 0) > 500 and not s["engel_izi"]
         basarili += ok
         print(f"{'✓' if ok else '✗'} {ad}")
