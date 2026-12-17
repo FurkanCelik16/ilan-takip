@@ -45,6 +45,14 @@ def kaynaklar(ham: dict) -> list[dict]:
     return k
 
 
+def ham_ozeti(ham: dict) -> dict:
+    """Gemini'den önce tekrar kontrolü için ham veriden asgari kayıt."""
+    t = lambda s: (s or "")[:10] or None
+    return {"kurum": ham["kurum"], "unvan": ham["baslik"], "kaynaklar": kaynaklar(ham),
+            "yayim_tarihi": t(ham.get("yayim_tarihi")), "basvuru_baslangic": t(ham.get("basvuru_baslangic")),
+            "basvuru_bitis": t(ham.get("basvuru_bitis"))}
+
+
 def kayit_olustur(ham: dict, c: IlanCikti, ilanlar: list[dict]) -> dict:
     # Kaynaktan yapılandırılmış gelen alanlar LLM'e değil ham veriye dayanır
     t = lambda s: (s or "")[:10] or None
@@ -81,7 +89,7 @@ def calistir(dry_run: bool, limit: int | None, sadece: str | None) -> dict:
     veri = oku_json(VERI, {"ilanlar": []})
     ilanlar: list[dict] = veri["ilanlar"]
     islenen: dict = oku_json(ISLENEN, {})
-    rapor = {"eklendi": [], "birlestirildi": [], "ilgisiz": [], "hata": [], "atlandi": 0}
+    rapor = {"eklendi": [], "birlestirildi": [], "ilgisiz": [], "celiski": [], "hata": [], "atlandi": 0}
 
     bekleyen = [(a, y, h) for a, y, h in ham_kayitlar()
                 if (sadece is None or sadece in a) and islenen.get(a, {}).get("durum") in (None, "hata")]
@@ -100,6 +108,13 @@ def calistir(dry_run: bool, limit: int | None, sadece: str | None) -> dict:
             rapor["birlestirildi"].append((etiket, mevcut["id"], "aynı link"))
             print(f"= {etiket}\n    zaten var (aynı link): {mevcut['id']}")
             continue
+        # 2) Ham veriyle (kurum/birim + son gün + başlık) mevcut kayıtta var mı? Varsa Gemini'ye gitme
+        if mevcut := dedup.kopyasini_bul(ham_ozeti(ham), ilanlar, (ham.get("birim", ""),)):
+            n = dedup.kaynak_ekle(mevcut, kaynaklar(ham))
+            islenen[anahtar] = {"durum": "birlestirildi", "ilan_id": mevcut["id"], "tarih": bugun(), "yol": "ham-dedup"}
+            rapor["birlestirildi"].append((etiket, mevcut["id"], f"{n} link eklendi"))
+            print(f"= {etiket}\n    mevcut kayıtla aynı (ham veri): {mevcut['id']} ({n} link eklendi)")
+            continue
         try:
             ayristirici = ayristirici or GeminiAyristirici()
             cikti = ayristirici.ayristir(ISTEM_METNI[ham["kaynak"]](ham))
@@ -109,6 +124,12 @@ def calistir(dry_run: bool, limit: int | None, sadece: str | None) -> dict:
             print(f"! {etiket}\n    HATA: {str(e)[:200]}")
             continue
 
+        if not cikti.ilgili_mi and ham.get("on_filtre") == "eslesti":
+            # Metinde Bilgisayar Müh. açıkça geçiyor ama Gemini ilgisiz dedi: sessizce düşürme
+            islenen[anahtar] = {"durum": "celiski", "neden": cikti.ilgisizlik_nedeni, "tarih": bugun()}
+            rapor["celiski"].append((etiket, cikti.ilgisizlik_nedeni, ham["url"]))
+            print(f"? {etiket}\n    ÇELİŞKİ (elle bakılmalı): {cikti.ilgisizlik_nedeni}")
+            continue
         if not cikti.ilgili_mi:
             islenen[anahtar] = {"durum": "ilgisiz", "neden": cikti.ilgisizlik_nedeni, "tarih": bugun()}
             rapor["ilgisiz"].append((etiket, cikti.ilgisizlik_nedeni))
@@ -147,6 +168,7 @@ def ozet_yaz(rapor: dict, dry_run: bool) -> None:
         f"- Eklendi: **{len(rapor['eklendi'])}**",
         f"- Mevcut kayıtla birleştirildi: {len(rapor['birlestirildi'])}",
         f"- İlgisiz bulundu: {len(rapor['ilgisiz'])}",
+        f"- Çelişki, elle bakılmalı: {len(rapor['celiski'])}",
         f"- Hata: {len(rapor['hata'])}",
         f"- Daha önce işlenmiş, atlandı: {rapor['atlandi']}",
         "",
@@ -157,6 +179,9 @@ def ozet_yaz(rapor: dict, dry_run: bool) -> None:
                      for k in rapor["eklendi"]]
     if rapor["ilgisiz"]:
         satirlar += ["", "**İlgisiz bulunanlar**"] + [f"- {e}: {n}" for e, n in rapor["ilgisiz"]]
+    if rapor["celiski"]:
+        satirlar += ["", "**Elle bakılmalı** (metinde Bilgisayar Müh. geçiyor, Gemini ilgisiz dedi)"]
+        satirlar += [f"- [{e}]({u}): {n}" for e, n, u in rapor["celiski"]]
     if rapor["hata"]:
         satirlar += ["", "**Hatalar**"] + [f"- {e}: {h}" for e, h in rapor["hata"]]
     metin = "\n".join(satirlar) + "\n"
@@ -175,7 +200,7 @@ def main() -> int:
     os.chdir(ROOT)
     rapor = calistir(a.dry_run, a.limit, a.sadece)
     ozet_yaz(rapor, a.dry_run)
-    return 1 if rapor["hata"] and not (rapor["eklendi"] or rapor["birlestirildi"] or rapor["ilgisiz"]) else 0
+    return 1 if rapor["hata"] and not (rapor["eklendi"] or rapor["birlestirildi"] or rapor["ilgisiz"] or rapor["celiski"]) else 0
 
 
 if __name__ == "__main__":

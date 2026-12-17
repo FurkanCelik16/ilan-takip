@@ -58,7 +58,10 @@ Hedef kişi: Bilgisayar Mühendisliği LİSANS mezunu. Yalnız verilen metne day
 1. ilgili_mi: Bilgisayar Mühendisliği lisans mezunu ilandaki hiçbir kadroya başvuramıyorsa false.
    Ön lisans / ortaöğretim kadroları ve yalnız başka bölümleri sayan kadrolar ilgisizdir.
    "Tüm lisans programları", "herhangi bir lisans", "mühendislik fakültelerinin tüm bölümleri" gibi
-   ifadeler başvurulabilir sayılır (true). Unvan, adet ve şartlara YALNIZ ilgili kadroları kat.
+   ifadeler başvurulabilir sayılır (true). Unvan, adet ve şartlara YALNIZ ilgili kadroları kat:
+   büro, destek, şoför, tekniker, temizlik gibi Bilgisayar Müh. mezununu ilgilendirmeyen kadroları
+   unvana ve adede ekleme. Kadro başlığındaki "ön filtre" notu, metinde nerede Bilgisayar Müh.
+   geçtiğini gösterir; bölüm listesini dikkatle oku.
 2. adet: Yalnız ilgili kadroların toplam kontenjanı. Kontenjan listesinde ya da metinde açıkça
    yazmıyorsa tahmin etme: adet null, adet_belirsiz true.
 3. ana_kategori: Zorunlu mesleki deneyim (en az X yıl) isteniyorsa ya da Sözleşmeli Bilişim Personeli
@@ -167,7 +170,8 @@ def kk_istem_metni(ham: dict, ana_metin_siniri: int = 40000) -> str:
     for n, k in enumerate(ham["kalemler"], 1):
         kont = ", ".join(f"{x['il']}: {x['adet']}" for x in k["kontenjan"]) or "belirtilmemiş"
         satirlar += [
-            f"[{n}] Unvan: {k['unvan'] or '-'} | Kontenjan: {kont} | Değerlendirme: {', '.join(k['degerlendirme']) or '-'}",
+            f"[{n}] Unvan: {k['unvan'] or '-'} | Kontenjan: {kont} | Değerlendirme: {', '.join(k['degerlendirme']) or '-'}"
+            f" | Ön filtre: {k.get('on_filtre')} ({k.get('neden', '')})",
             k["metin"] or "(kadro metni yok, ana metne bak)",
             "",
         ]
