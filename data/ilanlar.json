@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-11",
+  "guncelleme": "2026-12-17",
   "kaynak": "ilanlar.docx",
   "ilanlar": [
     {
@@ -29,6 +29,10 @@
         {
           "etiket": "İkinci kaynak",
           "url": "https://ilan.memurlar.net/ilan/87200/"
+        },
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5"
         }
       ]
     },
@@ -493,6 +497,10 @@
         {
           "etiket": "İkinci kaynak",
           "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/zafer_tablo1_2026.pdf"
+        },
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7cd2e5-b3d8-4c95-916b-6e1ff234b0b0"
         }
       ]
     },
@@ -519,6 +527,10 @@
         {
           "etiket": "Resmî Gazete",
           "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261114-4-12.pdf"
+        },
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024"
         }
       ]
     },
@@ -549,6 +561,10 @@
         {
           "etiket": "İkinci kaynak",
           "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-17.pdf"
+        },
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571"
         }
       ]
     },
@@ -1655,6 +1671,10 @@
         {
           "etiket": "Resmî Gazete",
           "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-11.pdf"
+        },
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=20b04c08-a1a3-4c86-93e3-f6876db3a74f"
         }
       ]
     },
@@ -1681,6 +1701,10 @@
         {
           "etiket": "Resmî Gazete",
           "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-5.pdf"
+        },
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d"
         }
       ]
     },
@@ -3121,6 +3145,146 @@
           "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/09/20260916-4-13.pdf"
         }
       ]
+    },
+    {
+      "id": "2026-12-15-adalet-bakanligi-sozlesmeli-bilisim-personeli",
+      "ana_kategori": "deneyimli",
+      "alt_kategori": "2.6. Sözleşmeli Bilişim Personeli (SBP)",
+      "kurum": "Adalet Bakanlığı",
+      "gorev_yeri": "Ankara (Merkez)",
+      "unvan": "Sözleşmeli Bilişim Personeli",
+      "adet": 22,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar mühendisliği, yazılım mühendisliği, elektrik, elektronik, elektrik-elektronik, endüstri mühendisliği ve ilgili fen/mühendislik bölümleri",
+      "yayim_tarihi": "2026-12-15",
+      "basvuru_baslangic": "2026-12-15",
+      "basvuru_bitis": "2026-12-29",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "En az 3 ila 8 yıl arası mesleki tecrübe şartı aranmaktadır. KPSS şartı bulunmamaktadır, sözlü sınav yapılacaktır. Güncel programlama dillerinden en az ikisinin bilinmesi gerekmektedir.",
+      "kaynaklar": [
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-14-gazi-universitesi-rektorlugu-muhendis-4-b-1",
+      "ana_kategori": "deneyimsiz",
+      "alt_kategori": "1.1. Bakanlıklar, kamu kurumları ve KİT’ler",
+      "kurum": "Gazi Üniversitesi Rektörlüğü",
+      "gorev_yeri": "Ankara / Merkez (1)",
+      "unvan": "Mühendis, 4/B (1)",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Müh., Yazılım Müh., Bilişim Sistemleri Müh. ve ilgili mühendislik programları",
+      "yayim_tarihi": "2026-12-14",
+      "basvuru_baslangic": "2026-12-14",
+      "basvuru_bitis": "2026-12-29",
+      "kpss_sarti_var": true,
+      "kpss_puani_min": 60,
+      "kpss_turu": "P3",
+      "dil_sarti": null,
+      "sartlar_ozet": "2026 yılı KPSS P3 puanından en az 60 almak gerekir. Vardiyalı çalışmaya engel durum olmamalıdır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-15-adalet-bakanligi-sozlesmeli-muhendis-yazilim-test-uzmani",
+      "ana_kategori": "deneyimli",
+      "alt_kategori": "2.7. Bakanlıklar, kamu kurumları ve KİT’ler",
+      "kurum": "Adalet Bakanlığı",
+      "gorev_yeri": "Ankara (Merkez Teşkilatı)",
+      "unvan": "Sözleşmeli Mühendis (Yazılım Test Uzmanı, Java Yazılım Geliştirme Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Ağ ve Sistem Mühendisi, Bilgi Güvenliği Mühendisi, Ses ve Görüntü Sistemleri Uzmanı, İş Analisti)",
+      "adet": 17,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Müh., Yazılım Müh., Elektrik-Elektronik Müh. ve ilgili mühendislik bölümleri",
+      "yayim_tarihi": "2026-12-15",
+      "basvuru_baslangic": "2026-12-15",
+      "basvuru_bitis": "2026-12-29",
+      "kpss_sarti_var": true,
+      "kpss_puani_min": 60,
+      "kpss_turu": "P3",
+      "dil_sarti": null,
+      "sartlar_ozet": "KPSS P3 puan türünden en az 60 puan almış olmak gerekir. Alanlara göre en az 1 ile 3 yıl arasında değişen mesleki tecrübe ve belge şartı aranır. Adaylar sadece tek bir gruba başvuru yapabilir.",
+      "kaynaklar": [
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-14-hacettepe-universitesi-rektorl-1-kidemli-yazilim-gelistirme-uzmani-java",
+      "ana_kategori": "deneyimli",
+      "alt_kategori": "2.6. Sözleşmeli Bilişim Personeli (SBP)",
+      "kurum": "Hacettepe Üniversitesi Rektörlüğü",
+      "gorev_yeri": "Ankara",
+      "unvan": "1. Kıdemli Yazılım Geliştirme Uzmanı (Java), 4/B (1)\n2. Frontend Yazılım Geliştirme Uzmanı, 4/B (1)\n3. Sistem Uzmanı, 4/B (1)",
+      "adet": 3,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar, yazılım, elektrik, elektronik, elektrik-elektronik ve endüstri mühendisliği bölümleri (ve ilan metnindeki diğer mühendislik, fen-edebiyat, eğitim fakültesi bölümleri)",
+      "yayim_tarihi": "2026-12-14",
+      "basvuru_baslangic": "2026-12-15",
+      "basvuru_bitis": "2026-12-30",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": "P3",
+      "dil_sarti": "Yabancı dil belgesi ibraz etmeyenlerin puanı sıfır sayılır",
+      "sartlar_ozet": "En az 3 veya 5 yıl mesleki tecrübe aranmaktadır. KPSS belgesi sunmayanların puanı 70 kabul edilir. Başvurular e-Devlet üzerinden Kariyer Kapısı ile yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-11-turk-isbirligi-ve-koordinasyon-alan-uzmani-bilisim-4-b-4",
+      "ana_kategori": "deneyimli",
+      "alt_kategori": "2.6. Sözleşmeli Bilişim Personeli (SBP)",
+      "kurum": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı",
+      "gorev_yeri": "Ankara",
+      "unvan": "Alan Uzmanı (Bilişim), 4/B (4)",
+      "adet": 4,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği, Yazılım Mühendisliği ve ilgili mühendislik programları",
+      "yayim_tarihi": "2026-12-11",
+      "basvuru_baslangic": "2026-12-14",
+      "basvuru_bitis": "2026-12-23",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": "İngilizce veya diğer belirtilen dillerden en az 80 YDS/e-YDS puanı",
+      "sartlar_ozet": "En az 5 yıl mesleki tecrübe aranmaktadır. KPSS puanı aranmayıp yazılı ve sözlü sınav yapılacaktır. Yabancı dil şartı bulunmaktadır.",
+      "kaynaklar": [
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
     }
   ]
 }
