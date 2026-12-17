@@ -11,6 +11,7 @@ Sıra:
 from __future__ import annotations
 
 import re
+import urllib.parse
 from datetime import date
 from difflib import SequenceMatcher
 
@@ -22,6 +23,8 @@ KURUM_DOLGU = {
 }
 PLATFORM_DESENLERI = {
     "kariyer_kapisi": re.compile(r"kariyerkapisi\.gov\.tr/IlanDetay\?i=([0-9a-f-]{36})", re.I),
+    # Aynı kurumun aynı son günlü farklı PDF'leri (örn. her meslek için ayrı form) ayrı ilandır
+    "iskur": re.compile(r"iskur\.gov\.tr/medya/([a-z0-9]+)/", re.I),
 }
 
 
@@ -68,9 +71,16 @@ def _platform_kimlikleri(ilan: dict) -> dict[str, set[str]]:
     return sonuc
 
 
+def url_anahtari(url: str) -> str:
+    """Kodlama farkı (ı / %C4%B1), sayfa çapası (#page=3) ve sondaki / linki farklı göstermesin."""
+    u = urllib.parse.unquote(url or "").split("#")[0].rstrip("/")
+    return u.replace("http://", "https://").replace("://iskur.gov.tr", "://www.iskur.gov.tr").casefold()
+
+
 def url_ile_bul(url: str, ilanlar: list[dict]) -> dict | None:
+    hedef = url_anahtari(url)
     for i in ilanlar:
-        if any(k.get("url") == url for k in i.get("kaynaklar", [])):
+        if any(url_anahtari(k.get("url", "")) == hedef for k in i.get("kaynaklar", [])):
             return i
     return None
 
@@ -98,11 +108,11 @@ def kopyasini_bul(yeni: dict, ilanlar: list[dict], ek_kurum_adlari: tuple[str, .
 
 def kaynak_ekle(mevcut: dict, kaynaklar: list[dict]) -> int:
     """Eksik kaynak linklerini ekler; eklenen sayısını döndürür."""
-    var = {k["url"] for k in mevcut.setdefault("kaynaklar", [])}
+    var = {url_anahtari(k["url"]) for k in mevcut.setdefault("kaynaklar", [])}
     eklenen = 0
     for k in kaynaklar:
-        if k["url"] and k["url"] not in var:
+        if k["url"] and url_anahtari(k["url"]) not in var:
             mevcut["kaynaklar"].append(k)
-            var.add(k["url"])
+            var.add(url_anahtari(k["url"]))
             eklenen += 1
     return eklenen

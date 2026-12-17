@@ -182,3 +182,23 @@ def kk_istem_metni(ham: dict, ana_metin_siniri: int = 40000) -> str:
         ana = ana[:ana_metin_siniri] + "\n…(kısaltıldı)"
     satirlar += ["== İLAN METNİ ==", ana]
     return "\n".join(satirlar)
+
+
+def iskur_istem_metni(ham: dict, metin_siniri: int = 30000) -> str:
+    """İŞKUR ham kaydı: asıl kaynak ekteki PDF'tir; çıkarılan/OCR metni yardımcıdır."""
+    metin = ham.get("metin") or ""
+    if len(metin) > metin_siniri:
+        metin = metin[:metin_siniri] + "\n…(kısaltıldı)"
+    return "\n".join([
+        "KAYNAK: İŞKUR (" + (ham.get("ilan_turu") or "kamu ilanı") + ")",
+        f"KURUM (İŞKUR listesindeki ad): {ham['kurum']}",
+        f"İL: {', '.join(ham.get('iller') or []) or '-'}",
+        f"SON BAŞVURU (İŞKUR listesi): {ham.get('basvuru_bitis') or '-'} {ham.get('bitis_saati') or ''}",
+        f"Ön filtre: {ham.get('on_filtre')} ({ham.get('neden', '')})",
+        "",
+        "İlanın kendisi ekteki PDF'tir; PDF taranmış olabilir, dikkatle oku.",
+        "İşçi alımı formlarında meslek adı (örn. 'Bilgisayar Mühendisi') ve öğrenim durumu birlikte değerlendirilir.",
+        "",
+        f"== PDF'TEN ÇIKARILAN METİN ({ham.get('metin_kaynagi') or '-'}, hatalı olabilir) ==",
+        metin or "(metin yok)",
+    ])

@@ -5,8 +5,9 @@ Akış: data/raw/<kaynak>/*.json → (URL ile hızlı tekrar kontrolü) → Gemi
 → tekrar kontrolü (dedup) → yeni ilan ekle ya da mevcut kayda kaynak linki ekle.
 İşlenen ham kayıtlar data/islenen.json'da tutulur; bir kez işlenen tekrar Gemini'ye gitmez.
 
-Kariyer Kapısı ham kayıtları Mac'te üretilir (bkz. scripts/mac/). Resmî Gazete ve İŞKUR
-tarayıcıları eklendiğinde burada çalıştırılacak.
+Kariyer Kapısı ham kayıtları Mac'te üretilir (bkz. scripts/mac/). İŞKUR ham kayıtlarını
+Actions, pipeline'dan hemen önce scripts.scrapers.iskur_kamu ile üretir; İŞKUR ilanları
+PDF'in kendisiyle birlikte Gemini'ye gider.
 
 Kullanım (repo kökünden):
     python -m scripts.update_pipeline --dry-run          # hiçbir dosyaya yazmaz
@@ -21,17 +22,18 @@ import sys
 from pathlib import Path
 
 from . import dedup
-from .llm_parser import GeminiAyristirici, IlanCikti, kk_istem_metni
+from .llm_parser import GeminiAyristirici, IlanCikti, iskur_istem_metni, kk_istem_metni
+from .scrapers.ag import istek
 from .ortak import (HAM, ISLENEN, ROOT, VERI, WEB_KOPYA, alt_kategori_adi, bugun, ilan_id,
                     oku_json, yaz_json)
 
-ISTEM_METNI = {"kariyer_kapisi": kk_istem_metni}
-ETIKET = {"kariyer_kapisi": "Kariyer Kapısı"}
+ISTEM_METNI = {"kariyer_kapisi": kk_istem_metni, "iskur": iskur_istem_metni}
+ETIKET = {"kariyer_kapisi": "Kariyer Kapısı", "iskur": "İŞKUR"}
 
 
 def ham_kayitlar() -> list[tuple[str, Path, dict]]:
     out = []
-    for yol in sorted(HAM.glob("*/*.json")):
+    for yol in sorted(HAM.glob("*/[!_]*.json")):  # _gorulen.json gibi yardımcı dosyalar hariç
         ham = oku_json(yol, None)
         if ham and ham.get("on_filtre") in ("eslesti", "belirsiz"):
             out.append((f"{ham['kaynak']}:{ham['kaynak_id']}", yol, ham))
@@ -56,7 +58,7 @@ def ham_ozeti(ham: dict) -> dict:
 def kayit_olustur(ham: dict, c: IlanCikti, ilanlar: list[dict]) -> dict:
     # Kaynaktan yapılandırılmış gelen alanlar LLM'e değil ham veriye dayanır
     t = lambda s: (s or "")[:10] or None
-    yayim = t(ham.get("yayim_tarihi")) or c.yayim_tarihi
+    yayim = t(ham.get("yayim_tarihi")) or c.yayim_tarihi or t(ham.get("ilk_gorulme"))
     bas = t(ham.get("basvuru_baslangic")) or c.basvuru_baslangic
     bit = t(ham.get("basvuru_bitis")) or c.basvuru_bitis
     adet = c.adet if not c.adet_belirsiz else None
@@ -122,7 +124,10 @@ def calistir(dry_run: bool, limit: int | None, sadece: str | None, yeniden: bool
             continue
         try:
             ayristirici = ayristirici or GeminiAyristirici()
-            cikti = ayristirici.ayristir(ISTEM_METNI[ham["kaynak"]](ham))
+            pdf = istek(ham["pdf_url"], zaman_asimi=60) if ham.get("pdf_url") else None
+            if pdf and not pdf.startswith(b"%PDF"):
+                pdf = None
+            cikti = ayristirici.ayristir(ISTEM_METNI[ham["kaynak"]](ham), pdf=pdf)
         except Exception as e:
             islenen[anahtar] = {"durum": "hata", "hata": str(e)[:300], "tarih": bugun()}
             rapor["hata"].append((etiket, str(e)[:200]))

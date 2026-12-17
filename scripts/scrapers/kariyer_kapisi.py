@@ -25,6 +25,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .ag import istek_json
+from .filtre import on_filtre, tr_kucuk  # noqa: F401  (tr_kucuk eski içe aktarmalar için)
 
 API = "https://api.kariyerkapisi.gov.tr/api"
 SITE = "https://kariyerkapisi.gov.tr"
@@ -34,10 +35,6 @@ CIKTI = ROOT / "data" / "raw" / "kariyer_kapisi"
 
 
 # ---------------------------------------------------------------- metin yardımcıları
-def tr_kucuk(s: str) -> str:
-    return s.replace("I", "ı").replace("İ", "i").lower()
-
-
 def bbcode_temizle(s: str) -> str:
     s = re.sub(r"\[\*\]", "\n• ", s or "")
     s = re.sub(r"\[/?[a-zA-Z]+(?:=[^\]]*)?\]", "", s)
@@ -45,39 +42,6 @@ def bbcode_temizle(s: str) -> str:
     s = re.sub(r"[ \t]+", " ", s)
     s = re.sub(r"\n\s*\n+", "\n\n", s)
     return s.strip()
-
-
-# ---------------------------------------------------------------- ön filtre
-# Bilgisayar Mühendisliği (ve adı geçen yakın programlar) açıkça sayılmış mı?
-BM_ACIK = re.compile(
-    r"bilgisayar\s+(?:bilimleri\s+|bilimi\s+(?:ve\s+)?|ve\s+(?:yazılım|enformatik|bilişim)\s+)?mühendisliğ"
-    r"|kontrol\s+ve\s+bilgisayar\s+mühendisliğ|yazılım\s+mühendisliğ"
-    # "Bilgisayar, Adli Bilişim, Yazılım ve Yapay Zekâ Mühendisliği" gibi listeler
-    r"|bilgisayar\s*(?:,|ve)\s[^.;:]{0,80}?mühendislik(?:ler)?(?:i|leri)?\b"
-)
-# Bilgisayar Müh. adı geçmese de başvurulabilir olabilir (LLM/insan teyidi gerekir)
-GENIS = re.compile(
-    r"(?:tüm|bütün|herhangi\s+bir)\s+(?:lisans|dört\s+yıllık|mühendislik|fakülte)"
-    r"|mühendislik\s+fakülte|tüm\s+mühendislik|bilişim\s+sistemleri|bilgi\s+işlem"
-    r"|yazılım|programcı|çözümleyici|siber|yapay\s+zek|veri\s+bilim|bilişim\s+personeli"
-)
-ALT_DUZEY = re.compile(r"ön\s?lisans|ortaöğretim|lise\s+(?:ve\s+dengi|mezun)")
-# İlanlar lisansı çoğu zaman "lisans" demeden anlatıyor: "...fakültelerinden / bölümlerinden mezun"
-LISANS_IZI = re.compile(r"(?<!ön )(?<!ön)lisans|fakülte|mühendisliğ|dört\s+yıllık|yükseköğretim\s+kurumlarının")
-
-
-def on_filtre(metin: str) -> tuple[str, str]:
-    """('eslesti' | 'belirsiz' | 'elendi', neden)"""
-    t = tr_kucuk(metin)
-    m = BM_ACIK.search(t)
-    if m:
-        return "eslesti", f"'{m.group(0)[:50]}' geçiyor"
-    if ALT_DUZEY.search(t) and not LISANS_IZI.search(t):
-        return "elendi", "yalnız ön lisans / ortaöğretim"
-    m = GENIS.search(t)
-    if m:
-        return "belirsiz", f"'{m.group(0)}' geçiyor, Bilgisayar Müh. adı yok"
-    return "elendi", "bilgisayar/bilişim ile ilgili bölüm yok"
 
 
 # ---------------------------------------------------------------- API
