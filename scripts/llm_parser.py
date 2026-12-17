@@ -38,6 +38,8 @@ class IlanCikti(BaseModel):
     kurum: str = Field(description="Başvuruyu alan kurum/birimin okunur adı, büyük harf değil")
     gorev_yeri: str = Field(description="'İl / İlçe'; birden çok ise 'İstanbul (2), İzmir (1)'; yoksa boş")
     unvan: str = Field(description="Yalnız ilgili kadrolar; birden çoksa numaralı satırlar")
+    ilgili_kadro_numaralari: list[int] = Field(default_factory=list,
+                                               description="Bilgisayar Müh. mezununun başvurabileceği kadroların [n] numaraları")
     adet: Optional[int] = Field(None, description="İlgili kadroların toplam kontenjanı; açıkça yazmıyorsa null")
     adet_belirsiz: bool
     havuz_tipi: Literal["sadece_bm", "ortak_havuz", "teyit_gerekli"]

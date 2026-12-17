@@ -10,6 +10,10 @@ on:
         description: "Dosya yazmadan yalnız rapor ver"
         type: boolean
         default: true
+      yeniden:
+        description: "İşlenmiş ilanları da Gemini'den geçir (yalnız dry-run, test için)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -39,7 +43,7 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
-            python -m scripts.update_pipeline --dry-run
+            python -m scripts.update_pipeline --dry-run ${{ inputs.yeniden && '--yeniden' || '' }}
           else
             python -m scripts.update_pipeline
           fi

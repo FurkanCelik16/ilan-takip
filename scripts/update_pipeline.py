@@ -60,6 +60,11 @@ def kayit_olustur(ham: dict, c: IlanCikti, ilanlar: list[dict]) -> dict:
     bas = t(ham.get("basvuru_baslangic")) or c.basvuru_baslangic
     bit = t(ham.get("basvuru_bitis")) or c.basvuru_bitis
     adet = c.adet if not c.adet_belirsiz else None
+    # Kontenjan kaynakta kalem bazında yapılandırılmışsa toplamı Gemini'ye bırakma
+    kalemler = ham.get("kalemler") or []
+    secilen = [kalemler[n - 1] for n in c.ilgili_kadro_numaralari if 1 <= n <= len(kalemler)]
+    if secilen and all(k.get("kontenjan") for k in secilen):
+        adet = sum(int(x["adet"] or 0) for k in secilen for x in k["kontenjan"]) or adet
     return {
         "id": "",  # aşağıda atanır
         "ana_kategori": c.ana_kategori,
@@ -85,14 +90,14 @@ def kayit_olustur(ham: dict, c: IlanCikti, ilanlar: list[dict]) -> dict:
     }
 
 
-def calistir(dry_run: bool, limit: int | None, sadece: str | None) -> dict:
+def calistir(dry_run: bool, limit: int | None, sadece: str | None, yeniden: bool = False) -> dict:
     veri = oku_json(VERI, {"ilanlar": []})
     ilanlar: list[dict] = veri["ilanlar"]
     islenen: dict = oku_json(ISLENEN, {})
     rapor = {"eklendi": [], "birlestirildi": [], "ilgisiz": [], "celiski": [], "hata": [], "atlandi": 0}
 
     bekleyen = [(a, y, h) for a, y, h in ham_kayitlar()
-                if (sadece is None or sadece in a) and islenen.get(a, {}).get("durum") in (None, "hata")]
+                if (sadece is None or sadece in a) and (yeniden or islenen.get(a, {}).get("durum") in (None, "hata"))]
     rapor["atlandi"] = len(ham_kayitlar()) - len(bekleyen)
     if limit:
         bekleyen = bekleyen[:limit]
@@ -101,15 +106,15 @@ def calistir(dry_run: bool, limit: int | None, sadece: str | None) -> dict:
     ayristirici = None
     for anahtar, yol, ham in bekleyen:
         etiket = f"{ham['kurum'][:40]} | {ham['baslik'][len(ham['kurum']):][:50].strip(' -')}"
-        # 1) Aynı link zaten kayıtlıysa Gemini'ye hiç gitme
-        if mevcut := dedup.url_ile_bul(ham["url"], ilanlar):
+        # 1) Aynı link zaten kayıtlıysa Gemini'ye hiç gitme (--yeniden ile test ederken atla)
+        if not yeniden and (mevcut := dedup.url_ile_bul(ham["url"], ilanlar)):
             dedup.kaynak_ekle(mevcut, kaynaklar(ham))
             islenen[anahtar] = {"durum": "birlestirildi", "ilan_id": mevcut["id"], "tarih": bugun(), "yol": "url"}
             rapor["birlestirildi"].append((etiket, mevcut["id"], "aynı link"))
             print(f"= {etiket}\n    zaten var (aynı link): {mevcut['id']}")
             continue
         # 2) Ham veriyle (kurum/birim + son gün + başlık) mevcut kayıtta var mı? Varsa Gemini'ye gitme
-        if mevcut := dedup.kopyasini_bul(ham_ozeti(ham), ilanlar, (ham.get("birim", ""),)):
+        if not yeniden and (mevcut := dedup.kopyasini_bul(ham_ozeti(ham), ilanlar, (ham.get("birim", ""),))):
             n = dedup.kaynak_ekle(mevcut, kaynaklar(ham))
             islenen[anahtar] = {"durum": "birlestirildi", "ilan_id": mevcut["id"], "tarih": bugun(), "yol": "ham-dedup"}
             rapor["birlestirildi"].append((etiket, mevcut["id"], f"{n} link eklendi"))
@@ -196,9 +201,13 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="hiçbir dosyaya yazma")
     ap.add_argument("--limit", type=int, help="en fazla N ham ilan işle")
     ap.add_argument("--sadece", help="yalnız anahtarında bu metin geçen ham ilanları işle")
+    ap.add_argument("--yeniden", action="store_true",
+                    help="işlenmiş ilanları da Gemini'den geçir (yalnız --dry-run ile; test için)")
     a = ap.parse_args()
+    if a.yeniden and not a.dry_run:
+        ap.error("--yeniden yalnız --dry-run ile kullanılabilir")
     os.chdir(ROOT)
-    rapor = calistir(a.dry_run, a.limit, a.sadece)
+    rapor = calistir(a.dry_run, a.limit, a.sadece, a.yeniden)
     ozet_yaz(rapor, a.dry_run)
     return 1 if rapor["hata"] and not (rapor["eklendi"] or rapor["birlestirildi"] or rapor["ilgisiz"] or rapor["celiski"]) else 0
 
