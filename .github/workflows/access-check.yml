@@ -19,3 +19,8 @@ jobs:
           python-version: "3.12"
       - name: Siteleri dene
         run: python scripts/check_access.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Resmî Gazete tarayıcısı (1 gün, OCR'sız, dosya yazmaz)
+        continue-on-error: true
+        run: |
+          pip install -q -r requirements.txt
+          python -m scripts.scrapers.resmi_gazete --dry-run --gun 2
