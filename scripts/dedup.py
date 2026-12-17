@@ -25,6 +25,7 @@ PLATFORM_DESENLERI = {
     "kariyer_kapisi": re.compile(r"kariyerkapisi\.gov\.tr/IlanDetay\?i=([0-9a-f-]{36})", re.I),
     # Aynı kurumun aynı son günlü farklı PDF'leri (örn. her meslek için ayrı form) ayrı ilandır
     "iskur": re.compile(r"iskur\.gov\.tr/medya/([a-z0-9]+)/", re.I),
+    "resmi_gazete": re.compile(r"resmigazete\.gov\.tr/ilanlar/eskiilanlar/\d{4}/\d\d/(\d{8}-\d+-\d+)\.pdf", re.I),
 }
 
 

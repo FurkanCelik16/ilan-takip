@@ -48,6 +48,12 @@ jobs:
         continue-on-error: true
         run: python -m scripts.scrapers.iskur_kamu
 
+      # Akademik ilanlar ve memur alımları; RG bazen yurt dışı IP'lere geç yanıt veriyor
+      - name: Resmî Gazete taraması
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python -m scripts.scrapers.resmi_gazete --gun 7
+
       - name: Pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

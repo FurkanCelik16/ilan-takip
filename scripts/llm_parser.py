@@ -202,3 +202,23 @@ def iskur_istem_metni(ham: dict, metin_siniri: int = 30000) -> str:
         f"== PDF'TEN ÇIKARILAN METİN ({ham.get('metin_kaynagi') or '-'}, hatalı olabilir) ==",
         metin or "(metin yok)",
     ])
+
+
+def rg_istem_metni(ham: dict, metin_siniri: int = 30000) -> str:
+    """Resmî Gazete ham kaydı: asıl kaynak ekteki PDF'tir (çoğu görüntü); OCR metni yardımcıdır."""
+    metin = ham.get("metin") or ""
+    if len(metin) > metin_siniri:
+        metin = metin[:metin_siniri] + "\n…(kısaltıldı)"
+    return "\n".join([
+        "KAYNAK: Resmî Gazete, Çeşitli İlanlar",
+        f"GAZETE TARİHİ (yayım tarihi): {ham.get('yayim_tarihi') or '-'}",
+        f"İLAN BAŞLIĞI: {ham['baslik']}",
+        f"Ön filtre: {ham.get('on_filtre')} ({ham.get('neden', '')})",
+        "",
+        "İlanın kendisi ekteki PDF'tir; sayfalar görüntü olabilir, dikkatle oku.",
+        "Personel alımı değilse (ihale, ruhsat iptali, duyuru vb.) ilgili_mi false.",
+        "Vakıf (özel) üniversitesinin alımıysa kamu alımı değildir: ilgili_mi false, nedenine 'vakıf üniversitesi' yaz.",
+        "",
+        f"== PDF'TEN ÇIKARILAN METİN ({ham.get('metin_kaynagi') or '-'}, hatalı olabilir) ==",
+        metin or "(metin yok)",
+    ])

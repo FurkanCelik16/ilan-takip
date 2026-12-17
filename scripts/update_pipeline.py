@@ -6,8 +6,8 @@ Akış: data/raw/<kaynak>/*.json → (URL ile hızlı tekrar kontrolü) → Gemi
 İşlenen ham kayıtlar data/islenen.json'da tutulur; bir kez işlenen tekrar Gemini'ye gitmez.
 
 Kariyer Kapısı ham kayıtları Mac'te üretilir (bkz. scripts/mac/). İŞKUR ham kayıtlarını
-Actions, pipeline'dan hemen önce scripts.scrapers.iskur_kamu ile üretir; İŞKUR ilanları
-PDF'in kendisiyle birlikte Gemini'ye gider.
+ve Resmî Gazete ham kayıtlarını Actions, pipeline'dan hemen önce scripts.scrapers.iskur_kamu
+ve scripts.scrapers.resmi_gazete ile üretir; bu ilanlar PDF'in kendisiyle Gemini'ye gider.
 
 Kullanım (repo kökünden):
     python -m scripts.update_pipeline --dry-run          # hiçbir dosyaya yazmaz
@@ -22,13 +22,13 @@ import sys
 from pathlib import Path
 
 from . import dedup
-from .llm_parser import GeminiAyristirici, IlanCikti, iskur_istem_metni, kk_istem_metni
+from .llm_parser import GeminiAyristirici, IlanCikti, iskur_istem_metni, kk_istem_metni, rg_istem_metni
 from .scrapers.ag import istek
 from .ortak import (HAM, ISLENEN, ROOT, VERI, WEB_KOPYA, alt_kategori_adi, bugun, ilan_id,
                     oku_json, yaz_json)
 
-ISTEM_METNI = {"kariyer_kapisi": kk_istem_metni, "iskur": iskur_istem_metni}
-ETIKET = {"kariyer_kapisi": "Kariyer Kapısı", "iskur": "İŞKUR"}
+ISTEM_METNI = {"kariyer_kapisi": kk_istem_metni, "iskur": iskur_istem_metni, "resmi_gazete": rg_istem_metni}
+ETIKET = {"kariyer_kapisi": "Kariyer Kapısı", "iskur": "İŞKUR", "resmi_gazete": "Resmî Gazete"}
 
 
 def ham_kayitlar() -> list[tuple[str, Path, dict]]:
