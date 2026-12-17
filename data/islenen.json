@@ -159,6 +159,18 @@
     "ilan_id": "2026-12-14-gazi-universitesi-rektorlugu-muhendis-4-b-1",
     "tarih": "2026-12-17"
   },
+  "kariyer_kapisi:45d71c25-ba9a-4c3c-ba52-f008548990c9": {
+    "durum": "birlestirildi",
+    "ilan_id": "2027-03-01-hazine-ve-maliye-bakanligi-ver-vergi-mufettis-yardimcisi",
+    "tarih": "2026-12-17",
+    "yol": "ham-dedup"
+  },
+  "kariyer_kapisi:5136b022-b233-438f-bba7-6bcfa2c22b13": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-17-tarim-ve-orman-bakanligi-doga-1-kidemli-devops-uzmani-ve-sistem-mimari",
+    "tarih": "2026-12-17",
+    "yol": "ham-dedup"
+  },
   "kariyer_kapisi:53df86f7-69bf-484f-819f-3ae498355b41": {
     "durum": "eklendi",
     "ilan_id": "2026-12-15-adalet-bakanligi-sozlesmeli-muhendis-yazilim-test-uzmani",
@@ -224,5 +236,148 @@
     "ilan_id": "2026-11-14-dicle-kalkinma-ajansi-dika-uzman-personel-teknik-grup",
     "tarih": "2026-12-17",
     "yol": "ham-dedup"
+  },
+  "kariyer_kapisi:cf61ced7-43f8-45d4-ba72-ba73e2a2327e": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-17-saglik-bakanligi-saglik-bilgi-1-kidemli-yazilim-uzmani-4-b-4-2-kidemli",
+    "tarih": "2026-12-17",
+    "yol": "ham-dedup"
+  },
+  "resmi_gazete:20261211-4-12": {
+    "durum": "celiski",
+    "neden": "vakıf üniversitesi",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261211-4-15": {
+    "durum": "ilgisiz",
+    "neden": "İlan sadece ortaöğretim mezunu şoför alımı içermektedir ve herhangi bir lisans veya önlisans mezuniyeti bulunmaması şartı aranmaktadır.",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261211-4-18": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-11-turk-isbirligi-ve-koordinasyon-alan-uzmani-bilisim-4-b-4",
+    "tarih": "2026-12-17",
+    "yol": "dedup"
+  },
+  "resmi_gazete:20261211-4-20": {
+    "durum": "celiski",
+    "neden": "vakıf üniversitesi",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261212-4-3": {
+    "durum": "celiski",
+    "neden": "Vakıf üniversitesi",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261212-4-8": {
+    "durum": "ilgisiz",
+    "neden": "İlan edilen öğretim üyesi ve öğretim elemanı kadrolarının hiçbirinde Bilgisayar Mühendisliği mezunlarına yer verilmemiştir.",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261214-4-1": {
+    "durum": "ilgisiz",
+    "neden": "İlanda Bilgisayar Mühendisliği lisans mezunlarının başvurabileceği herhangi bir lisans kadrosu bulunmamaktadır.",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261214-4-10": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-14-kafkas-universitesi-ogretim-gorevlisi-ders-verecek-4-b-1",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261214-4-12": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-14-sirnak-universitesi-doktor-ogretim-uyesi-bilgisayar-muhendis",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261214-4-2": {
+    "durum": "ilgisiz",
+    "neden": "İlandaki kadrolar Hukuk ve Tıp Fakültelerine yönelik olup Bilgisayar Mühendisliği mezunlarının başvurabileceği bir kadro bulunmamaktadır.",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261214-4-8": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-14-gazi-universitesi-rektorlugu-muhendis-4-b-1",
+    "tarih": "2026-12-17",
+    "yol": "dedup"
+  },
+  "resmi_gazete:20261215-4-10": {
+    "durum": "ilgisiz",
+    "neden": "İlandaki kadrolar Harita Mühendisliği, Diş Hekimliği, Tıp, İlahiyat, Endüstri Mühendisliği ve İnşaat Mühendisliği gibi farklı alanları şart koşmaktadır; Bilgisayar Mühendisliği mezunlarının başvurabileceği bir kadro bulunmamaktadır.",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261215-4-11": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-14-hacettepe-universitesi-rektorl-1-kidemli-yazilim-gelistirme-uzmani-java",
+    "tarih": "2026-12-17",
+    "yol": "dedup"
+  },
+  "resmi_gazete:20261215-4-12": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-15-istanbul-topkapi-universitesi-1-doktor-ogretim-uyesi-4-b-3-2-arastirma",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261215-4-13": {
+    "durum": "celiski",
+    "neden": "vakıf üniversitesi",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261215-4-16": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-15-orta-dogu-teknik-universitesi-arastirma-gorevlisi-50-d-5",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261215-4-2": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-15-adalet-bakanligi-sozlesmeli-bilisim-personeli",
+    "tarih": "2026-12-17",
+    "yol": "dedup"
+  },
+  "resmi_gazete:20261216-4-10": {
+    "durum": "celiski",
+    "neden": "vakıf üniversitesi",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261216-4-16": {
+    "durum": "ilgisiz",
+    "neden": "İlândaki kadrolar için doçentlik veya doktora unvanlarının ilgili alanlarda alınmış olması şartı aranmakta olup, bilgisayar mühendisliği lisans mezunlarının doğrudan başvurabileceği uygun kadro bulunmamaktadır.",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261216-4-17": {
+    "durum": "celiski",
+    "neden": "vakıf üniversitesi",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261217-4-10": {
+    "durum": "ilgisiz",
+    "neden": "Vakıf üniversitesi",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261217-4-11": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-17-samsun-universitesi-doktor-ogretim-uyesi-bilgisayar-muhendis",
+    "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261217-4-3": {
+    "durum": "birlestirildi",
+    "ilan_id": "2027-03-01-hazine-ve-maliye-bakanligi-ver-vergi-mufettis-yardimcisi",
+    "tarih": "2026-12-17",
+    "yol": "dedup"
+  },
+  "resmi_gazete:20261217-4-4": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-17-saglik-bakanligi-saglik-bilgi-1-kidemli-yazilim-uzmani-4-b-4-2-kidemli",
+    "tarih": "2026-12-17",
+    "yol": "dedup"
+  },
+  "resmi_gazete:20261217-4-5": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-17-tarim-ve-orman-bakanligi-doga-1-kidemli-devops-uzmani-ve-sistem-mimari",
+    "tarih": "2026-12-17",
+    "yol": "dedup"
+  },
+  "resmi_gazete:20261217-4-7": {
+    "durum": "celiski",
+    "neden": "vakıf üniversitesi",
+    "tarih": "2026-12-17"
   }
 }

@@ -3193,6 +3193,10 @@
         {
           "etiket": "Kariyer Kapısı",
           "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2"
+        },
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf"
         }
       ],
       "otomatik": true,
@@ -3221,6 +3225,10 @@
         {
           "etiket": "Kariyer Kapısı",
           "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746"
+        },
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-8.pdf"
         }
       ],
       "otomatik": true,
@@ -3281,6 +3289,10 @@
         {
           "etiket": "Kariyer Kapısı",
           "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50"
+        },
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-11.pdf"
         }
       ],
       "otomatik": true,
@@ -3313,6 +3325,10 @@
         {
           "etiket": "İŞKUR",
           "url": "https://www.iskur.gov.tr/medya/fq3nm521/tika-tuerk-i%C5%9Fbirli%C4%9Fi-ve-koordinasyon-ajans%C4%B1-soezle%C5%9Fmeli-alan-uzman%C4%B1-al%C4%B1m-ilan%C4%B1-23122026.pdf"
+        },
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-18.pdf"
         }
       ],
       "otomatik": true,
@@ -3341,6 +3357,14 @@
         {
           "etiket": "İŞKUR",
           "url": "https://www.iskur.gov.tr/medya/2kseottt/sa%C4%9Fl%C4%B1k-bakanl%C4%B1%C4%9F%C4%B1-soezle%C5%9Fmeli-bili%C5%9Fim-personeli-al%C4%B1m-ilan%C4%B1-04012027.pdf"
+        },
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=cf61ced7-43f8-45d4-ba72-ba73e2a2327e"
+        },
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-4.pdf"
         }
       ],
       "otomatik": true,
@@ -3369,6 +3393,14 @@
         {
           "etiket": "İŞKUR",
           "url": "https://www.iskur.gov.tr/medya/mjhdlau5/do%C4%9Fa-ve-milli-parklar-genel-mueduerlue%C4%9Fue-soezle%C5%9Fmeli-bili%C5%9Fim-personeli-al%C4%B1m-ilan%C4%B1-27122026.pdf"
+        },
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13"
+        },
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-5.pdf"
         }
       ],
       "otomatik": true,
@@ -3397,6 +3429,154 @@
         {
           "etiket": "İŞKUR",
           "url": "https://www.iskur.gov.tr/medya/xhlkn3hr/hazine-ve-maliye-bakanl%C4%B1%C4%9F%C4%B1-vergi-muefetti%C5%9F-yard%C4%B1mc%C4%B1l%C4%B1%C4%9F%C4%B1-s%C4%B1nav-ilan%C4%B1-12032027.pdf"
+        },
+        {
+          "etiket": "Kariyer Kapısı",
+          "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=45d71c25-ba9a-4c3c-ba52-f008548990c9"
+        },
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-14-kafkas-universitesi-ogretim-gorevlisi-ders-verecek-4-b-1",
+      "ana_kategori": "deneyimli",
+      "alt_kategori": "2.8. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Kafkas Üniversitesi",
+      "gorev_yeri": "Kars",
+      "unvan": "Öğretim Görevlisi (Ders Verecek), 4/B (1)",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar veya Mekatronik Mühendisliği lisans ve tezli yüksek lisans mezunu olmak.",
+      "yayim_tarihi": "2026-12-14",
+      "basvuru_baslangic": "2026-12-14",
+      "basvuru_bitis": "2026-12-28",
+      "kpss_sarti_var": true,
+      "kpss_puani_min": 70,
+      "kpss_turu": "SAY",
+      "dil_sarti": null,
+      "sartlar_ozet": "Bilgisayar veya Mekatronik Mühendisliği lisans ve tezli yüksek lisans mezunu olmak gerekir. Alanında en az 1 yıl tecrübe ve FREERTOS sistemleri çalışması şarttır. ALES en az 70 puan olmalıdır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-10.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-14-sirnak-universitesi-doktor-ogretim-uyesi-bilgisayar-muhendis",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Şırnak Üniversitesi",
+      "gorev_yeri": "Şırnak",
+      "unvan": "Doktor Öğretim Üyesi, Bilgisayar Mühendisliği (1)",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "sadece_bm",
+      "mezuniyet_detay": "Lisans ve lisansüstü eğitimini Bilgisayar Mühendisliği alanında yapmış olmak.",
+      "yayim_tarihi": "2026-12-14",
+      "basvuru_baslangic": "2026-12-14",
+      "basvuru_bitis": "2026-12-28",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Lisans ve lisansüstü eğitimi Bilgisayar Mühendisliği alanında olmak ve uygulamalı yapay zeka konusunda bilimsel yayın yapmış olmak gerekir. Başvurular şahsen veya posta yoluyla yapılmalıdır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-12.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-15-istanbul-topkapi-universitesi-1-doktor-ogretim-uyesi-4-b-3-2-arastirma",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "İstanbul Topkapı Üniversitesi",
+      "gorev_yeri": "İstanbul",
+      "unvan": "1. Doktor Öğretim Üyesi, 4/B (3)\n2. Araştırma Görevlisi, 4/B (1)",
+      "adet": 4,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Bilimleri, Bilgisayar Donanımı, Bilgisayar Yazılımı, Bilgisayar Mühendisliği ve Yazılım Mühendisliği",
+      "yayim_tarihi": "2026-12-15",
+      "basvuru_baslangic": "2026-12-15",
+      "basvuru_bitis": "2026-12-29",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": "Araştırma görevlisi kadrosu için YDS en az 50",
+      "sartlar_ozet": "İlgili alanlarda lisans mezunu olmak ve tezli yüksek lisans veya doktora yapıyor/yapmış olmak gerekir. Araştırma görevlisi için en az 70 ALES puanı istenir. Başvurular şahsen veya posta yoluyla yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-12.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-15-orta-dogu-teknik-universitesi-arastirma-gorevlisi-50-d-5",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Orta Doğu Teknik Üniversitesi",
+      "gorev_yeri": "Ankara",
+      "unvan": "Araştırma Görevlisi, 50/d (5)",
+      "adet": 5,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zeka Mühendisliği veya Elektrik-Elektronik Mühendisliği",
+      "yayim_tarihi": "2026-12-15",
+      "basvuru_baslangic": "2026-12-15",
+      "basvuru_bitis": "2026-12-29",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": "YDS/e-YDS veya eşdeğerliği kabul edilen sınavdan en az 80 puan",
+      "sartlar_ozet": "Bilgisayar, Yazılım, Yapay Zeka veya Elektrik-Elektronik Mühendisliği mezunu olmak. Bilgisayar Mühendisliği, Robotik veya Yapay Zeka anabilim dalında tezli yüksek lisans/doktora öğrencisi olmak. 35 yaşını doldurmamış olmak ve ALES SAY ≥ 80.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-16.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-samsun-universitesi-doktor-ogretim-uyesi-bilgisayar-muhendis",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Samsun Üniversitesi",
+      "gorev_yeri": "Samsun",
+      "unvan": "Doktor Öğretim Üyesi (Bilgisayar Mühendisliği / Yazılım Mühendisliği doktorası olanlar için)",
+      "adet": 2,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği alanında doktora yapmış olmak",
+      "yayim_tarihi": "2026-12-17",
+      "basvuru_baslangic": "2026-12-17",
+      "basvuru_bitis": "2026-12-31",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "İlgili alanlarda doktora derecesine sahip olmak ve SCI/SCI-Expanded dergilerde belirtilen konularda yayın yapmış olmak gerekir. Adaylar ilan edilen kadrolardan yalnızca birine başvurabilir.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-11.pdf"
         }
       ],
       "otomatik": true,
