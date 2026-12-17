@@ -41,8 +41,9 @@ def bugun() -> date:
     return datetime.now(timezone(timedelta(hours=3))).date()
 
 
-def sayfa(url: str) -> str:
-    return istek(url).decode("cp1254", "replace")
+def sayfa(url: str, deneme: int = 3) -> str:
+    # RG bazı yurt dışı IP'lere geç yanıt veriyor; zaman aşımını uzun tut
+    return istek(url, deneme=deneme, zaman_asimi=60).decode("cp1254", "replace")
 
 
 def temiz(s: str) -> str:
@@ -59,10 +60,11 @@ def kurum_adi(baslik: str) -> str:
 
 def cesitli_ilanlar_url(gun: date) -> str | None:
     try:
-        fihrist = sayfa(f"{SITE}/eskiler/{gun:%Y/%m/%Y%m%d}.htm")
+        fihrist = sayfa(f"{SITE}/eskiler/{gun:%Y/%m/%Y%m%d}.htm", deneme=2)
     except Exception as e:
-        print(f"  ! {gun}: fihrist alınamadı ({e})", file=sys.stderr)
-        return None
+        # Fihrist açılmazsa bilinen adı dene: Çeşitli İlanlar her gün "-4" sayfası
+        print(f"  ! {gun}: fihrist alınamadı ({e}); -4 sayfası doğrudan deneniyor", file=sys.stderr)
+        return f"{SITE}/ilanlar/eskiilanlar/{gun:%Y/%m/%Y%m%d}-4.htm"
     m = CESITLI.search(fihrist)
     if not m:
         return None  # o gün ilan bölümü yok
@@ -73,7 +75,11 @@ def gunun_ilanlari(gun: date) -> list[dict]:
     url = cesitli_ilanlar_url(gun)
     if not url:
         return []
-    s = sayfa(url)
+    try:
+        s = sayfa(url)
+    except Exception as e:
+        print(f"  ! {gun}: Çeşitli İlanlar alınamadı ({e}); sonraki koşuda yeniden denenecek", file=sys.stderr)
+        return []
     dizin = url.rsplit("/", 1)[0]
     ilanlar = []
     for href, metin in PDF_LINK.findall(s):
