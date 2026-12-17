@@ -43,8 +43,9 @@ LISTELER = {
 ROOT = Path(__file__).resolve().parents[2]
 CIKTI = ROOT / "data" / "raw" / "iskur"
 GORULEN = CIKTI / "_gorulen.json"
-OCR_SAYFA = 6           # uzun ilanlarda ilk N sayfa yeterli (ilan formu baştadır)
-MIN_METIN = 200         # bundan kısa metin "taranmış" sayılır
+OCR_SAYFA = 10          # uzun ilanlarda ilk N sayfa yeterli (ilan formu baştadır)
+MIN_METIN = 200         # sayfa başına bundan kısa metin "taranmış" sayılır
+# (Resmî Gazete'nin "resim" ilanlarında her sayfada yalnız gazete başlığı metin olarak durur)
 
 SATIR = re.compile(r'<tr class="clickable-row"(.*?)</tr>', re.S)
 IL_SECENEK = re.compile(r'<option value="([^"]+)" data-id="([^"]+)"[^>]*>\s*[^<(]*\((\d+)\)')
@@ -96,14 +97,15 @@ def ilanlari_listele() -> list[dict]:
 
 
 # ---------------------------------------------------------------- PDF → metin
-def pdf_metni(pdf: bytes) -> str:
+def pdf_metni(pdf: bytes) -> tuple[str, int]:
+    """(metin, sayfa sayısı)"""
     from pypdf import PdfReader
 
     try:
         r = PdfReader(io.BytesIO(pdf))
-        return "\n".join((p.extract_text() or "") for p in r.pages).strip()
+        return "\n".join((p.extract_text() or "") for p in r.pages).strip(), len(r.pages)
     except Exception:
-        return ""
+        return "", 1
 
 
 def ocr_var() -> bool:
@@ -128,8 +130,8 @@ def ilani_incele(ozet: dict, ocr: bool) -> dict:
     pdf = istek(ozet["url"], zaman_asimi=60)
     if not pdf.startswith(b"%PDF"):
         return {**ozet, "on_filtre": "pdf_degil", "neden": f"PDF yerine {pdf[:40]!r}", "metin": "", "metin_kaynagi": "-"}
-    metin, kaynak = pdf_metni(pdf), "pdf"
-    if len(metin) < MIN_METIN:
+    (metin, sayfa), kaynak = pdf_metni(pdf), "pdf"
+    if len(metin) < MIN_METIN * min(sayfa, OCR_SAYFA):
         if not ocr:
             return {**ozet, "on_filtre": "taranmis", "neden": "taranmış PDF, OCR yok", "metin": metin, "metin_kaynagi": "-"}
         metin, kaynak = ocr_metni(pdf), "ocr"

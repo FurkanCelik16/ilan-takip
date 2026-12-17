@@ -57,9 +57,17 @@ def tarih_yakin(a: dict, b: dict, gun: int = 30) -> bool:
     return False
 
 
-def unvan_benzer(a: str, b: str) -> bool:
+def unvan_orani(a: str, b: str) -> float:
     n = lambda s: re.sub(r"\W+", " ", tr_kucuk(s)).strip()
-    return SequenceMatcher(None, n(a), n(b)).ratio() >= 0.5
+    return SequenceMatcher(None, n(a), n(b)).ratio()
+
+
+def _kelimeler(s: str) -> set[str]:
+    return {w for w in re.findall(r"\w+", tr_kucuk(s)) if len(w) > 2 and w not in KURUM_DOLGU}
+
+
+def unvan_benzer(a: str, b: str) -> bool:
+    return unvan_orani(a, b) >= 0.5
 
 
 def _platform_kimlikleri(ilan: dict) -> dict[str, set[str]]:
@@ -92,6 +100,7 @@ def kopyasini_bul(yeni: dict, ilanlar: list[dict], ek_kurum_adlari: tuple[str, .
 
     yeni_kimlik = _platform_kimlikleri(yeni)
     adlar = (yeni["kurum"], *[a for a in ek_kurum_adlari if a])
+    adaylar: list[tuple[float, dict]] = []
     for mevcut in ilanlar:
         if not any(kurum_esles(ad, mevcut["kurum"]) for ad in adlar):
             continue
@@ -99,11 +108,16 @@ def kopyasini_bul(yeni: dict, ilanlar: list[dict], ek_kurum_adlari: tuple[str, .
         mevcut_kimlik = _platform_kimlikleri(mevcut)
         if any(p in mevcut_kimlik and not (yeni_kimlik[p] & mevcut_kimlik[p]) for p in yeni_kimlik):
             continue
+        oran = unvan_orani(yeni["unvan"], mevcut["unvan"])
+        # Uzun/kısa unvanlarda oran düşük kalır; ortak kelime sayısı seçimde daha belirleyici
+        puan = len(_kelimeler(yeni["unvan"]) & _kelimeler(mevcut["unvan"])) + oran
         if yeni.get("basvuru_bitis") and yeni["basvuru_bitis"] == mevcut.get("basvuru_bitis"):
-            return mevcut
-        if tarih_yakin(yeni, mevcut) and unvan_benzer(yeni["unvan"], mevcut["unvan"]):
-            return mevcut
-    return None
+            adaylar.append((puan, mevcut))
+        elif tarih_yakin(yeni, mevcut) and oran >= 0.5:
+            adaylar.append((puan, mevcut))
+    # Aynı kurumun aynı gün biten iki ilanı olabilir (örn. Adalet SBP ve Sözleşmeli Mühendis):
+    # unvanı en çok benzeyeni seç
+    return max(adaylar, key=lambda x: x[0])[1] if adaylar else None
 
 
 def kaynak_ekle(mevcut: dict, kaynaklar: list[dict]) -> int:
