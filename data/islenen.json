@@ -71,6 +71,11 @@
     "neden": "İlan ön lisans (Bilgisayar Programcılığı, Bilgisayar Teknolojileri vb.) mezunlarını aramaktadır, lisans düzeyinde Bilgisayar Mühendisliği şartı aranmamaktadır.",
     "tarih": "2026-12-17"
   },
+  "iskur:qchnjttn": {
+    "durum": "ilgisiz",
+    "neden": "İlan sadece Endüstri Mühendisliği mezunlarını kabul etmektedir.",
+    "tarih": "2026-12-17"
+  },
   "iskur:s0zhpsfw": {
     "durum": "ilgisiz",
     "neden": "İlan edilen uzman ve destek personeli pozisyonları Bilgisayar Mühendisliği mezuniyetini kabul etmemektedir.",
