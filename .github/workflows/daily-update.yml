@@ -43,16 +43,18 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-tur poppler-utils > /dev/null
 
-      # Ham kayıtları her koşuda yazar (dry-run'da da), commit yalnız gerçek koşuda atılır
-      - name: İŞKUR taraması
-        continue-on-error: true
-        run: python -m scripts.scrapers.iskur_kamu
-
       # Akademik ilanlar ve memur alımları; RG bazen yurt dışı IP'lere geç yanıt veriyor
       - name: Resmî Gazete taraması
         continue-on-error: true
         timeout-minutes: 20
-        run: python -m scripts.scrapers.resmi_gazete --gun 7
+        run: |
+          echo "Çıkış IP: $(curl -s --max-time 5 https://ipinfo.io/org || echo bilinmiyor)"
+          python -m scripts.scrapers.resmi_gazete --gun 7
+
+      # Ham kayıtları her koşuda yazar (dry-run'da da), commit yalnız gerçek koşuda atılır
+      - name: İŞKUR taraması
+        continue-on-error: true
+        run: python -m scripts.scrapers.iskur_kamu
 
       - name: Pipeline
         env:
