@@ -1,4 +1,108 @@
 {
+  "iskur:2kseottt": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-17-saglik-bakanligi-saglik-bilgi-1-kidemli-yazilim-uzmani-4-b-4-2-kidemli",
+    "tarih": "2026-12-17"
+  },
+  "iskur:2s1dinfx": {
+    "durum": "ilgisiz",
+    "neden": "İlan Makine Mühendisi pozisyonu için verilmiştir ve Bilgisayar Mühendisliği mezunlarını kapsamamaktadır.",
+    "tarih": "2026-12-17"
+  },
+  "iskur:400d0taa": {
+    "durum": "ilgisiz",
+    "neden": "İlanda bilgisayar mühendisliği lisans mezunlarının başvurabileceği herhangi bir mühendislik kadrosu bulunmamaktadır.",
+    "tarih": "2026-12-17"
+  },
+  "iskur:dxub2ra1": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-15-adalet-bakanligi-sozlesmeli-muhendis-yazilim-test-uzmani",
+    "tarih": "2026-12-17",
+    "yol": "ham-dedup"
+  },
+  "iskur:fq3nm521": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-11-turk-isbirligi-ve-koordinasyon-alan-uzmani-bilisim-4-b-4",
+    "tarih": "2026-12-17",
+    "yol": "ham-dedup"
+  },
+  "iskur:i4sc5v0b": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-11-25-isbak-a-s-ibb-istiraki-ar-ge-uzman-yardimcisi",
+    "tarih": "2026-12-17",
+    "yol": "url"
+  },
+  "iskur:mjhdlau5": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-17-tarim-ve-orman-bakanligi-doga-1-kidemli-devops-uzmani-ve-sistem-mimari",
+    "tarih": "2026-12-17"
+  },
+  "iskur:nj5hnvh5": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-11-26-turkiye-su-enstitusu-suen-muhendis-bilgisayar-muhendisi",
+    "tarih": "2026-12-17",
+    "yol": "ham-dedup"
+  },
+  "iskur:p4gdn3ps": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-11-24-rekabet-kurumu-rekabet-uzman-yardimcisi-bilisim",
+    "tarih": "2026-12-17",
+    "yol": "dedup"
+  },
+  "iskur:pbrhgxj3": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-11-11-savunma-sanayii-baskanligi-ssb-proje-bazli-sozlesmeli-personel",
+    "tarih": "2026-12-17",
+    "yol": "ham-dedup"
+  },
+  "iskur:pigp3g3p": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-11-14-dicle-kalkinma-ajansi-dika-uzman-personel-teknik-grup",
+    "tarih": "2026-12-17",
+    "yol": "ham-dedup"
+  },
+  "iskur:pompvn2p": {
+    "durum": "ilgisiz",
+    "neden": "İlan sadece İnşaat Mühendisliği lisans mezunlarını aramaktadır.",
+    "tarih": "2026-12-17"
+  },
+  "iskur:q0xlyq35": {
+    "durum": "ilgisiz",
+    "neden": "İlan ön lisans (Bilgisayar Programcılığı, Bilgisayar Teknolojileri vb.) mezunlarını aramaktadır, lisans düzeyinde Bilgisayar Mühendisliği şartı aranmamaktadır.",
+    "tarih": "2026-12-17"
+  },
+  "iskur:s0zhpsfw": {
+    "durum": "ilgisiz",
+    "neden": "İlan edilen uzman ve destek personeli pozisyonları Bilgisayar Mühendisliği mezuniyetini kabul etmemektedir.",
+    "tarih": "2026-12-17"
+  },
+  "iskur:s23lea3x": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-07-tarim-ve-orman-bakanligi-tarim-ve-orman-uzman-yardimcisi-bilgisay",
+    "tarih": "2026-12-17",
+    "yol": "ham-dedup"
+  },
+  "iskur:tagnwznk": {
+    "durum": "ilgisiz",
+    "neden": "İlanda yer alan pozisyonlar Bilgisayar Mühendisliği mezuniyetini kabul etmemektedir veya farklı alanları şart koşmaktadır.",
+    "tarih": "2026-12-17"
+  },
+  "iskur:wxucj2fs": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-04-kuzey-anadolu-kalkinma-ajansi-uzman-personel-muhendislik-grubu",
+    "tarih": "2026-12-17",
+    "yol": "ham-dedup"
+  },
+  "iskur:xhlkn3hr": {
+    "durum": "eklendi",
+    "ilan_id": "2027-03-01-hazine-ve-maliye-bakanligi-ver-vergi-mufettis-yardimcisi",
+    "tarih": "2026-12-17"
+  },
+  "iskur:yyih05cq": {
+    "durum": "ilgisiz",
+    "neden": "İlan sadece meslek liselerinin ilgili bölümleri veya ilgili mesleki yeterlilik belgelerine sahip adayları kabul etmektedir, bilgisayar mühendisliği lisans mezunları için uygun kadro bulunmamaktadır.",
+    "tarih": "2026-12-17"
+  },
   "kariyer_kapisi:0c36199b-a675-4ed5-b418-7df9decea6fa": {
     "durum": "birlestirildi",
     "ilan_id": "2026-12-07-tarim-ve-orman-bakanligi-tarim-ve-orman-uzman-yardimcisi-bilgisay",

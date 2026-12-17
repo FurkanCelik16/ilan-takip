@@ -123,6 +123,10 @@
         {
           "etiket": "İkinci kaynak",
           "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e"
+        },
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/nj5hnvh5/tuerkiye-su-enstituesue-ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1-soezle%C5%9Fmeli-personel-al%C4%B1m-ilan%C4%B1-26122026.pdf"
         }
       ]
     },
@@ -273,6 +277,10 @@
         {
           "etiket": "İkinci kaynak",
           "url": "https://www.isinolsa.com/wp-content/uploads/2026/11/rekabet-kurumu-55-uzman-yardimcisi-alimi.pdf"
+        },
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/p4gdn3ps/rekabet-kurumu-ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1-rekabet-uzman-yard%C4%B1mc%C4%B1l%C4%B1%C4%9F%C4%B1-s%C4%B1nav-ilan%C4%B1-21122026.pdf"
         }
       ]
     },
@@ -303,6 +311,10 @@
         {
           "etiket": "İkinci kaynak",
           "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0c36199b-a675-4ed5-b418-7df9decea6fa"
+        },
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/s23lea3x/tar%C4%B1m-ve-orman-bakanl%C4%B1%C4%9F%C4%B1-tar%C4%B1m-ve-orman-uzman-yard%C4%B1mc%C4%B1l%C4%B1%C4%9F%C4%B1-s%C4%B1nav-ilan%C4%B1-31122026.pdf"
         }
       ]
     },
@@ -531,6 +543,10 @@
         {
           "etiket": "Kariyer Kapısı",
           "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024"
+        },
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/pigp3g3p/dicle-kalk%C4%B1nma-ajans%C4%B1-personel-al%C4%B1m-ilan%C4%B1-18122026.pdf"
         }
       ]
     },
@@ -565,6 +581,10 @@
         {
           "etiket": "Kariyer Kapısı",
           "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571"
+        },
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalk%C4%B1nma-ajans%C4%B1-personel-al%C4%B1m-ilan%C4%B1-14012027-kastamonu.pdf"
         }
       ]
     },
@@ -1299,6 +1319,10 @@
         {
           "etiket": "İkinci kaynak",
           "url": "https://devlet.tc/tr/kamu-ilanlari/cumhurbaskanligi-savunma-sanayii-baskanligi-26-personel-alacak"
+        },
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/pbrhgxj3/cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1-savunma-sanayii-ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1-proje-bazl%C4%B1-soezle%C5%9Fmeli-personel-al%C4%B1m-ilan%C4%B1-21122026.pdf"
         }
       ]
     },
@@ -3225,6 +3249,10 @@
         {
           "etiket": "Kariyer Kapısı",
           "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41"
+        },
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/dxub2ra1/adalet-bakanl%C4%B1%C4%9F%C4%B1-soezle%C5%9Fmeli-muehendis-al%C4%B1m-ilan%C4%B1-29122026.pdf"
         }
       ],
       "otomatik": true,
@@ -3281,6 +3309,94 @@
         {
           "etiket": "Kariyer Kapısı",
           "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48"
+        },
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/fq3nm521/tika-tuerk-i%C5%9Fbirli%C4%9Fi-ve-koordinasyon-ajans%C4%B1-soezle%C5%9Fmeli-alan-uzman%C4%B1-al%C4%B1m-ilan%C4%B1-23122026.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-saglik-bakanligi-saglik-bilgi-1-kidemli-yazilim-uzmani-4-b-4-2-kidemli",
+      "ana_kategori": "deneyimli",
+      "alt_kategori": "2.6. Sözleşmeli Bilişim Personeli (SBP)",
+      "kurum": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürlüğü",
+      "gorev_yeri": "Ankara",
+      "unvan": "1. Kıdemli Yazılım Uzmanı, 4/B (4)\n2. Kıdemli Yapay Zekâ Uzmanı, 4/B (1)\n3. Kıdemli Sızma Testi Uzmanı, 4/B (1)\n4. Kıdemli Windows Sistem Uzmanı, 4/B (1)\n5. Linux Sistem Uzmanı, 4/B (2)",
+      "adet": 9,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar mühendisliği, yazılım mühendisliği, elektrik, elektronik, elektrik-elektronik, endüstri mühendisliği ve diğer ilgili mühendislik/fen-edebiyat/eğitim/fen fakültesi bölümleri",
+      "yayim_tarihi": "2026-12-17",
+      "basvuru_baslangic": "2026-12-17",
+      "basvuru_bitis": "2027-01-04",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": "P3",
+      "dil_sarti": "İngilizce YDS veya dengi puan (belge ibraz edilmezse 0 sayılır)",
+      "sartlar_ozet": "Yazılım, ağ veya siber güvenlik alanında en az 5 yıl (Linux için en az 3 yıl) mesleki tecrübe istenmektedir. Adaylar Kariyer Kapısı üzerinden 04.01.2027 saat 15.00'e kadar başvurabilir. KPSS puanı olmayan veya belge ibraz etmeyenlerin puanı 70 kabul edilir.",
+      "kaynaklar": [
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/2kseottt/sa%C4%9Fl%C4%B1k-bakanl%C4%B1%C4%9F%C4%B1-soezle%C5%9Fmeli-bili%C5%9Fim-personeli-al%C4%B1m-ilan%C4%B1-04012027.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-tarim-ve-orman-bakanligi-doga-1-kidemli-devops-uzmani-ve-sistem-mimari",
+      "ana_kategori": "deneyimli",
+      "alt_kategori": "2.6. Sözleşmeli Bilişim Personeli (SBP)",
+      "kurum": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+      "gorev_yeri": "Ankara",
+      "unvan": "1. Kıdemli DevOps Uzmanı ve Sistem Mimarı, 4/B (1)\n2. Kalite Güvence (KG) ve Test Uzmanı, 4/B (1)\n3. Yazılım Uzmanı, 4/B (1)\n4. Yapay Zekâ Mühendisi, 4/B (1)\n5. Yapay Zekâ Çözüm Mühendisi, 4/B (1)\n6. Jeo-Uzamsal (Geospatial) Yapay Zekâ Uzmanı, 4/B (1)\n7. Saha Teknolojileri ve IoT Uzmanı, 4/B (1)\n8. Siber Güvenlik Uzmanı, 4/B (1)",
+      "adet": 8,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar, yazılım, elektrik, elektronik, elektrik-elektronik ve endüstri mühendisliği bölümleri (ve diğer belirli mühendislik/fen-edebiyat bölümleri)",
+      "yayim_tarihi": "2026-12-17",
+      "basvuru_baslangic": "2026-12-17",
+      "basvuru_bitis": "2026-12-27",
+      "kpss_sarti_var": true,
+      "kpss_puani_min": 70,
+      "kpss_turu": "P3",
+      "dil_sarti": "YDS veya eşdeğer sınavı puanı (Belge ibraz edilmeyenlerin yabancı dil puanı 0 kabul edilir)",
+      "sartlar_ozet": "En az 3 yıl mesleki tecrübe şartı aranmaktadır. KPSSP3 puanının %70'i ve YDS/eşdeğer puanının %30'u baz alınarak sıralama yapılır; KPSS belgesi ibraz etmeyenlerin puanı 70 sayılır. Başvurular Kariyer Kapısı üzerinden çevrimiçi yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/mjhdlau5/do%C4%9Fa-ve-milli-parklar-genel-mueduerlue%C4%9Fue-soezle%C5%9Fmeli-bili%C5%9Fim-personeli-al%C4%B1m-ilan%C4%B1-27122026.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2027-03-01-hazine-ve-maliye-bakanligi-ver-vergi-mufettis-yardimcisi",
+      "ana_kategori": "deneyimsiz",
+      "alt_kategori": "1.2. Uzman yardımcısı, denetçi ve müfettiş alımları",
+      "kurum": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı",
+      "gorev_yeri": "Ankara",
+      "unvan": "Vergi Müfettiş Yardımcısı",
+      "adet": 20,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği ve belirtilen diğer mühendislik fakültesi bölümleri",
+      "yayim_tarihi": "2027-03-01",
+      "basvuru_baslangic": "2027-03-01",
+      "basvuru_bitis": "2027-03-12",
+      "kpss_sarti_var": true,
+      "kpss_puani_min": 80,
+      "kpss_turu": "KPSSP1, KPSSP2, KPSSP3",
+      "dil_sarti": null,
+      "sartlar_ozet": "01.01.1992 ve sonraki doğumlular başvurabilir. 2025 veya 2026 KPSS P1, P2, P3 türlerinden en az 80 puan almak gerekir. Başvuranlardan en yüksek puanlı ilk 100 aday sınava çağrılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/xhlkn3hr/hazine-ve-maliye-bakanl%C4%B1%C4%9F%C4%B1-vergi-muefetti%C5%9F-yard%C4%B1mc%C4%B1l%C4%B1%C4%9F%C4%B1-s%C4%B1nav-ilan%C4%B1-12032027.pdf"
         }
       ],
       "otomatik": true,
