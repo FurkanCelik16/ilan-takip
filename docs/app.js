@@ -164,8 +164,14 @@ function detay(i) {
     </details>`;
 }
 
+/** Son 7 günde otomatik eklenen ilanlar "Yeni" rozeti alır. */
+function yeniRozeti(i) {
+  if (!i.otomatik || !i.eklenme_tarihi || gunFarki(i.eklenme_tarihi, BUGUN) > 7) return "";
+  return ` <span class="rozet rozet-yeni" title="${tarihYaz(i.eklenme_tarihi)} tarihinde otomatik eklendi. Bilgileri ilan metninden kontrol edin.">Yeni</span>`;
+}
+
 function kurumHucre(i) {
-  return `<div class="font-semibold text-slate-900">${esc(i.kurum)}</div>
+  return `<div class="font-semibold text-slate-900">${esc(i.kurum)}${yeniRozeti(i)}</div>
     ${i.gorev_yeri ? `<div class="text-xs text-slate-500">${esc(i.gorev_yeri)}</div>` : ""}
     <div class="text-[11px] text-slate-400 mt-0.5">${esc(i.alt_kategori)}</div>`;
 }

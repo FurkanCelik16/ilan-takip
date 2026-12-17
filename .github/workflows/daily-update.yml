@@ -1,0 +1,70 @@
+name: Günlük ilan güncellemesi
+
+# TR saatiyle 09:00 ve 18:00 (Mac'teki Kariyer Kapısı taraması 08:30 / 17:30'da çalışır)
+on:
+  schedule:
+    - cron: "0 6,15 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dosya yazmadan yalnız rapor ver"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: ilan-guncelleme
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            python -m scripts.update_pipeline --dry-run
+          else
+            python -m scripts.update_pipeline
+          fi
+
+      - name: Değişiklik varsa commit ve push
+        id: commit
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: |
+          if git diff --quiet -- data/ docs/data/; then
+            echo "Değişiklik yok, commit atılmadı."
+            echo "degisti=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/data/
+          git commit -m "chore: yeni ilanlar güncellendi [$(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')]"
+          # Bu arada Mac yeni ham ilan yüklemiş olabilir
+          git pull --rebase origin main
+          git push origin main
+          echo "degisti=true" >> "$GITHUB_OUTPUT"
+
+      # GITHUB_TOKEN ile yapılan push Pages derlemesini her zaman tetiklemiyor; elle iste
+      - name: Pages derlemesini tetikle
+        if: steps.commit.outputs.degisti == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

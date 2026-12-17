@@ -57,6 +57,7 @@
 .rozet-yakinda  { background: #dbeafe; color: #1d4ed8; }
 .rozet-kapandi  { background: #f1f5f9; color: #64748b; }
 .rozet-belirsiz { background: #fef3c7; color: #92400e; }
+.rozet-yeni     { background: #ede9fe; color: #6d28d9; vertical-align: 1px; }
 
 .etiket {
   display: inline-block;

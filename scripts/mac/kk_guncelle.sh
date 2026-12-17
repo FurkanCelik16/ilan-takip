@@ -15,7 +15,12 @@ if [[ -n "$(git status --porcelain -- data/raw/kariyer_kapisi)" ]]; then
   echo "data/raw/kariyer_kapisi içinde commit edilmemiş değişiklik var, önce onlar yükleniyor."
 fi
 
-git pull --rebase --autostash -q origin main
+# Mac uykudan yeni uyandıysa ağ birkaç saniye/dakika gecikebilir: 5 dakikaya kadar bekle
+for deneme in {1..10}; do
+  git pull --rebase --autostash -q origin main && break
+  if (( deneme == 10 )); then echo "Ağ gelmedi, bu tur atlandı."; exit 1; fi
+  echo "Ağ bekleniyor ($deneme/10)..."; sleep 30
+done
 
 .venv/bin/python -m scripts.scrapers.kariyer_kapisi
 
