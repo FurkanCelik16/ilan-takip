@@ -26,6 +26,11 @@
     "tarih": "2026-12-17",
     "yol": "ham-dedup"
   },
+  "iskur:i1uf21sk": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-18-ezine-22-eylul-destek-turizm-s-bilgi-islem-destek-uzmani",
+    "tarih": "2026-12-18"
+  },
   "iskur:i4sc5v0b": {
     "durum": "birlestirildi",
     "ilan_id": "2026-11-25-isbak-a-s-ibb-istiraki-ar-ge-uzman-yardimcisi",
@@ -379,5 +384,25 @@
     "durum": "celiski",
     "neden": "vakıf üniversitesi",
     "tarih": "2026-12-17"
+  },
+  "resmi_gazete:20261218-4-14": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-18-gaziantep-universitesi-rektorl-dr-ogretim-uyesi-2547-sayili-kanun-3",
+    "tarih": "2026-12-18"
+  },
+  "resmi_gazete:20261218-4-2": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-18-izmir-yuksek-teknoloji-enstitu-1-doktor-ogretim-uyesi-bilgisayar-muhend",
+    "tarih": "2026-12-18"
+  },
+  "resmi_gazete:20261218-4-5": {
+    "durum": "celiski",
+    "neden": "vakıf üniversitesi",
+    "tarih": "2026-12-18"
+  },
+  "resmi_gazete:20261218-4-6": {
+    "durum": "ilgisiz",
+    "neden": "İlgi gösterilen kadrolar Bilgisayar Mühendisliği mezuniyetini veya ortak havuzu kabul etmemektedir.",
+    "tarih": "2026-12-18"
   }
 }

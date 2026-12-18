@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-17",
+  "guncelleme": "2026-12-18",
   "kaynak": "ilanlar.docx",
   "ilanlar": [
     {
@@ -3581,6 +3581,90 @@
       ],
       "otomatik": true,
       "eklenme_tarihi": "2026-12-17"
+    },
+    {
+      "id": "2026-12-18-ezine-22-eylul-destek-turizm-s-bilgi-islem-destek-uzmani",
+      "ana_kategori": "deneyimsiz",
+      "alt_kategori": "1.6. Belediye, bağlı kuruluş ve iştirakler",
+      "kurum": "Ezine 22 Eylül Destek Turizm San. ve Tic. Ltd. Şti.",
+      "gorev_yeri": "Çanakkale / Ezine",
+      "unvan": "Bilgi İşlem Destek Uzmanı",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Lisans veya Ön lisans mezunu olmak",
+      "yayim_tarihi": "2026-12-18",
+      "basvuru_baslangic": "2026-12-18",
+      "basvuru_bitis": "2026-12-30",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Lisans veya ön lisans mezunu olmak gerekir. Windows Server, Linux, sunucu ve ağ yönetimi konularında bilgi sahibi olunmalıdır. Başvurular e-posta yoluyla özgeçmiş gönderilerek yapılır.",
+      "kaynaklar": [
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/i1uf21sk/ezine-22e-yluel-bilgi-i%C5%9Flem-engelli-statue.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-gaziantep-universitesi-rektorl-dr-ogretim-uyesi-2547-sayili-kanun-3",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Gaziantep Üniversitesi Rektörlüğü",
+      "gorev_yeri": "Gaziantep",
+      "unvan": "Dr. Öğretim Üyesi, 2547 sayılı Kanun (3)",
+      "adet": 2,
+      "adet_belirsiz": false,
+      "havuz_tipi": "sadece_bm",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği",
+      "yayim_tarihi": "2026-12-18",
+      "basvuru_baslangic": "2026-12-18",
+      "basvuru_bitis": "2027-01-04",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "İlgili alanlarda lisans ve doktora derecelerine sahip olmak gereklidir. Başvurular online ve şahsen/vekaletle yapılacaktır. Adaylar ilan edilen kadrolardan en fazla birine başvurabilirler.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-14.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-izmir-yuksek-teknoloji-enstitu-1-doktor-ogretim-uyesi-bilgisayar-muhend",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "İzmir Yüksek Teknoloji Enstitüsü",
+      "gorev_yeri": "İzmir",
+      "unvan": "1. Doktor Öğretim Üyesi, Bilgisayar Mühendisliği (2)",
+      "adet": 2,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Elektrik Mühendisliği ve Bilgisayar Bilimleri, Bilişim Sistemleri alanlarından birinden doktora öğrenimi görmüş olmak.",
+      "yayim_tarihi": "2026-12-18",
+      "basvuru_baslangic": "2026-12-18",
+      "basvuru_bitis": "2027-01-02",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "İlgili bilişim alanlarında doktora yapmış olmak ve senatonun belirlediği yabancı dil puanını sağlamak gereklidir. Başvurular ilanın yayım tarihinden itibaren 15 gün içinde ÜBYS üzerinden yapılacaktır. 657 sayılı Kanun'un 48. maddesindeki şartlar aranır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-2.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-18"
     }
   ]
 }
