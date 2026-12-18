@@ -25,7 +25,7 @@ from . import dedup
 from .llm_parser import GeminiAyristirici, IlanCikti, iskur_istem_metni, kk_istem_metni, rg_istem_metni
 from .scrapers.ag import istek
 from .ortak import (HAM, ISLENEN, ROOT, VERI, WEB_KOPYA, alt_kategori_adi, bugun, ilan_id,
-                    oku_json, yaz_json)
+                    oku_json, vakif_universitesi, yaz_json)
 
 ISTEM_METNI = {"kariyer_kapisi": kk_istem_metni, "iskur": iskur_istem_metni, "resmi_gazete": rg_istem_metni}
 ETIKET = {"kariyer_kapisi": "Kariyer Kapısı", "iskur": "İŞKUR", "resmi_gazete": "Resmî Gazete"}
@@ -107,7 +107,8 @@ def calistir(dry_run: bool, limit: int | None, sadece: str | None, yeniden: bool
 
     ayristirici = None
     for anahtar, yol, ham in bekleyen:
-        etiket = f"{ham['kurum'][:40]} | {ham['baslik'][len(ham['kurum']):][:50].strip(' -')}"
+        kalan = ham["baslik"][len(ham["kurum"]):].strip(" -:")
+        etiket = f"{ham['kurum'][:40]} | {kalan[:50] if len(kalan) > 5 else ham['kaynak_id']}"
         # 1) Aynı link zaten kayıtlıysa Gemini'ye hiç gitme (--yeniden ile test ederken atla)
         if not yeniden and (mevcut := dedup.url_ile_bul(ham["url"], ilanlar)):
             dedup.kaynak_ekle(mevcut, kaynaklar(ham))
@@ -121,6 +122,13 @@ def calistir(dry_run: bool, limit: int | None, sadece: str | None, yeniden: bool
             islenen[anahtar] = {"durum": "birlestirildi", "ilan_id": mevcut["id"], "tarih": bugun(), "yol": "ham-dedup"}
             rapor["birlestirildi"].append((etiket, mevcut["id"], f"{n} link eklendi"))
             print(f"= {etiket}\n    mevcut kayıtla aynı (ham veri): {mevcut['id']} ({n} link eklendi)")
+            continue
+        # 3) Vakıf üniversiteleri kamu alımı değil (YÖK listesi); Gemini'ye gitme
+        if vakif := vakif_universitesi(ham["kurum"]):
+            neden = f"vakıf üniversitesi ({vakif}, YÖK listesi)"
+            islenen[anahtar] = {"durum": "ilgisiz", "neden": neden, "tarih": bugun()}
+            rapor["ilgisiz"].append((etiket, neden))
+            print(f"✗ {etiket}\n    ilgisiz: {neden}")
             continue
         try:
             ayristirici = ayristirici or GeminiAyristirici()

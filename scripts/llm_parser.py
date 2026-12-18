@@ -217,7 +217,7 @@ def rg_istem_metni(ham: dict, metin_siniri: int = 30000) -> str:
         "",
         "İlanın kendisi ekteki PDF'tir; sayfalar görüntü olabilir, dikkatle oku.",
         "Personel alımı değilse (ihale, ruhsat iptali, duyuru vb.) ilgili_mi false.",
-        "Vakıf (özel) üniversitesinin alımıysa kamu alımı değildir: ilgili_mi false, nedenine 'vakıf üniversitesi' yaz.",
+        "Vakıf üniversiteleri YÖK listesine göre önceden elendi; bu kurumu vakıf üniversitesi diye eleme.",
         "",
         f"== PDF'TEN ÇIKARILAN METİN ({ham.get('metin_kaynagi') or '-'}, hatalı olabilir) ==",
         metin or "(metin yok)",

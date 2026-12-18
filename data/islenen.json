@@ -249,9 +249,10 @@
     "yol": "ham-dedup"
   },
   "resmi_gazete:20261211-4-12": {
-    "durum": "celiski",
-    "neden": "vakıf üniversitesi",
-    "tarih": "2026-12-17"
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (ANTALYA BELEK ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-18",
+    "duzeltme": true
   },
   "resmi_gazete:20261211-4-15": {
     "durum": "ilgisiz",
@@ -265,14 +266,16 @@
     "yol": "dedup"
   },
   "resmi_gazete:20261211-4-20": {
-    "durum": "celiski",
-    "neden": "vakıf üniversitesi",
-    "tarih": "2026-12-17"
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (MUDANYA ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-18",
+    "duzeltme": true
   },
   "resmi_gazete:20261212-4-3": {
-    "durum": "celiski",
-    "neden": "Vakıf üniversitesi",
-    "tarih": "2026-12-17"
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-18",
+    "duzeltme": true
   },
   "resmi_gazete:20261212-4-8": {
     "durum": "ilgisiz",
@@ -317,14 +320,16 @@
     "yol": "dedup"
   },
   "resmi_gazete:20261215-4-12": {
-    "durum": "eklendi",
-    "ilan_id": "2026-12-15-istanbul-topkapi-universitesi-1-doktor-ogretim-uyesi-4-b-3-2-arastirma",
-    "tarih": "2026-12-17"
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (İSTANBUL TOPKAPI ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-18",
+    "duzeltme": true
   },
   "resmi_gazete:20261215-4-13": {
-    "durum": "celiski",
-    "neden": "vakıf üniversitesi",
-    "tarih": "2026-12-17"
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (KAPADOKYA ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-18",
+    "duzeltme": true
   },
   "resmi_gazete:20261215-4-16": {
     "durum": "eklendi",
@@ -338,9 +343,10 @@
     "yol": "dedup"
   },
   "resmi_gazete:20261216-4-10": {
-    "durum": "celiski",
-    "neden": "vakıf üniversitesi",
-    "tarih": "2026-12-17"
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (İSTANBUL RUMELİ ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-18",
+    "duzeltme": true
   },
   "resmi_gazete:20261216-4-16": {
     "durum": "ilgisiz",
@@ -348,9 +354,9 @@
     "tarih": "2026-12-17"
   },
   "resmi_gazete:20261216-4-17": {
-    "durum": "celiski",
-    "neden": "vakıf üniversitesi",
-    "tarih": "2026-12-17"
+    "durum": "hata",
+    "hata": "Gemini devlet üniversitesini vakıf saydı; yeniden denenecek",
+    "tarih": "2026-12-18"
   },
   "resmi_gazete:20261217-4-10": {
     "durum": "ilgisiz",
@@ -381,9 +387,10 @@
     "yol": "dedup"
   },
   "resmi_gazete:20261217-4-7": {
-    "durum": "celiski",
-    "neden": "vakıf üniversitesi",
-    "tarih": "2026-12-17"
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (BEYKOZ ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-18",
+    "duzeltme": true
   },
   "resmi_gazete:20261218-4-14": {
     "durum": "eklendi",
@@ -396,9 +403,10 @@
     "tarih": "2026-12-18"
   },
   "resmi_gazete:20261218-4-5": {
-    "durum": "celiski",
-    "neden": "vakıf üniversitesi",
-    "tarih": "2026-12-18"
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (ATILIM ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-18",
+    "duzeltme": true
   },
   "resmi_gazete:20261218-4-6": {
     "durum": "ilgisiz",

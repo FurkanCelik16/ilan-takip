@@ -67,3 +67,16 @@ def alt_kategori_adi(ana: str, taban: str, ilanlar: list[dict]) -> str:
     no = ANA_NO[ana]
     sira = max((int(m.group(1)) for ad in mevcut if (m := re.match(rf"{no}\.(\d+)\.", ad))), default=0) + 1
     return f"{no}.{sira}. {taban}"
+
+
+_VAKIF: list[tuple[str, str]] | None = None
+
+
+def vakif_universitesi(kurum: str) -> str | None:
+    """Kurum adı YÖK'ün vakıf üniversiteleri listesindeyse listedeki adını döndürür."""
+    global _VAKIF
+    if _VAKIF is None:
+        liste = oku_json(ROOT / "data" / "vakif_universiteleri.json", {}).get("universiteler", [])
+        _VAKIF = sorted(((tr_kucuk(a), a) for a in liste), key=lambda x: len(x[0]), reverse=True)
+    ad = " ".join(tr_kucuk(kurum).split())
+    return next((asil for kucuk, asil in _VAKIF if kucuk in ad), None)

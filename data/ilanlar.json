@@ -3499,34 +3499,6 @@
       "eklenme_tarihi": "2026-12-17"
     },
     {
-      "id": "2026-12-15-istanbul-topkapi-universitesi-1-doktor-ogretim-uyesi-4-b-3-2-arastirma",
-      "ana_kategori": "yl_akademik",
-      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
-      "kurum": "İstanbul Topkapı Üniversitesi",
-      "gorev_yeri": "İstanbul",
-      "unvan": "1. Doktor Öğretim Üyesi, 4/B (3)\n2. Araştırma Görevlisi, 4/B (1)",
-      "adet": 4,
-      "adet_belirsiz": false,
-      "havuz_tipi": "ortak_havuz",
-      "mezuniyet_detay": "Bilgisayar Bilimleri, Bilgisayar Donanımı, Bilgisayar Yazılımı, Bilgisayar Mühendisliği ve Yazılım Mühendisliği",
-      "yayim_tarihi": "2026-12-15",
-      "basvuru_baslangic": "2026-12-15",
-      "basvuru_bitis": "2026-12-29",
-      "kpss_sarti_var": false,
-      "kpss_puani_min": null,
-      "kpss_turu": null,
-      "dil_sarti": "Araştırma görevlisi kadrosu için YDS en az 50",
-      "sartlar_ozet": "İlgili alanlarda lisans mezunu olmak ve tezli yüksek lisans veya doktora yapıyor/yapmış olmak gerekir. Araştırma görevlisi için en az 70 ALES puanı istenir. Başvurular şahsen veya posta yoluyla yapılacaktır.",
-      "kaynaklar": [
-        {
-          "etiket": "Resmî Gazete",
-          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-12.pdf"
-        }
-      ],
-      "otomatik": true,
-      "eklenme_tarihi": "2026-12-17"
-    },
-    {
       "id": "2026-12-15-orta-dogu-teknik-universitesi-arastirma-gorevlisi-50-d-5",
       "ana_kategori": "yl_akademik",
       "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
