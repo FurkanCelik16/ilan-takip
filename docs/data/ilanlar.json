@@ -3637,6 +3637,34 @@
       ],
       "otomatik": true,
       "eklenme_tarihi": "2026-12-18"
+    },
+    {
+      "id": "2026-12-16-turkiye-uluslararasi-islam-bil-ogretim-gorevlisi-ders-veren",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi",
+      "gorev_yeri": "",
+      "unvan": "Öğretim Görevlisi (Ders Veren)",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "sadece_bm",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği Lisans mezunu olmak ve tezli yüksek lisans yapmış olmak.",
+      "yayim_tarihi": "2026-12-16",
+      "basvuru_baslangic": "2026-12-16",
+      "basvuru_bitis": "2026-12-26",
+      "kpss_sarti_var": true,
+      "kpss_puani_min": 70,
+      "kpss_turu": "SAY",
+      "dil_sarti": "İngilizce en az 85, Arapça en az 70 puan",
+      "sartlar_ozet": "Bilgisayar Mühendisliği lisans ve tezli yüksek lisans mezunu olmak gerekir. ALES (SAY) en az 70 puan olmalıdır. İngilizce YDS/e-YDS vb. en az 85 ve Arapça en az 70 puan istenmektedir.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-17.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-18"
     }
   ]
 }
