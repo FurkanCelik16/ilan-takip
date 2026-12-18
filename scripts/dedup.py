@@ -114,7 +114,9 @@ def kopyasini_bul(yeni: dict, ilanlar: list[dict], ek_kurum_adlari: tuple[str, .
         puan = len(_kelimeler(yeni["unvan"]) & _kelimeler(mevcut["unvan"])) + oran
         if yeni.get("basvuru_bitis") and yeni["basvuru_bitis"] == mevcut.get("basvuru_bitis"):
             adaylar.append((puan, mevcut))
-        elif tarih_yakin(yeni, mevcut) and oran >= 0.5:
+        elif (tarih_yakin(yeni, mevcut) and oran >= 0.5
+              # İki kaydın son günü de biliniyor ve farklıysa aynı kurumun yeni bir alımıdır
+              and not (yeni.get("basvuru_bitis") and mevcut.get("basvuru_bitis"))):
             adaylar.append((puan, mevcut))
     # Aynı kurumun aynı gün biten iki ilanı olabilir (örn. Adalet SBP ve Sözleşmeli Mühendis):
     # unvanı en çok benzeyeni seç
