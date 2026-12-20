@@ -417,5 +417,15 @@
     "durum": "eklendi",
     "ilan_id": "2026-12-19-konya-buyuksehir-belediye-bask-muhendis-bilgisayar-4-b",
     "tarih": "2026-12-19"
+  },
+  "resmi_gazete:20261220-4-1": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-20-emniyet-genel-mudurlugu-polis-komiser-yardimcisi-adayi-ogrenci-8-donem",
+    "tarih": "2026-12-20"
+  },
+  "resmi_gazete:20261220-4-3": {
+    "durum": "ilgisiz",
+    "neden": "İlândaki tüm akademik kadrolar doçent ünvanı veya farklı uzmanlık/bölüm şartı gerektirdiğinden bilgisayar mühendisliği lisans mezunu doğrudan başvuru yapamamaktadır.",
+    "tarih": "2026-12-20"
   }
 }
