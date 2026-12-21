@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-20",
+  "guncelleme": "2026-12-21",
   "kaynak": "ilanlar.docx",
   "ilanlar": [
     {
@@ -3721,6 +3721,34 @@
       ],
       "otomatik": true,
       "eklenme_tarihi": "2026-12-20"
+    },
+    {
+      "id": "2026-12-21-izmir-demokrasi-universitesi-ogretim-gorevlisi-ub-4-b",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "İzmir Demokrasi Üniversitesi",
+      "gorev_yeri": "İzmir",
+      "unvan": "Öğretim Görevlisi (UB), 4/B",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Öğretim Teknolojileri Eğitimi, Bilgisayar Bilimleri, Yapay Zekâ Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans programları",
+      "yayim_tarihi": "2026-12-21",
+      "basvuru_baslangic": "2026-12-21",
+      "basvuru_bitis": "2027-01-04",
+      "kpss_sarti_var": true,
+      "kpss_puani_min": 70,
+      "kpss_turu": "ALES",
+      "dil_sarti": "İngilizce YDS/e-YDS ≥65",
+      "sartlar_ozet": "İlgili alanlardan lisans mezunu olmak ve tezli yüksek lisans yapmış olmak gereklidir. ALES en az 70, YDS/e-YDS en az 65 puan istenmektedir. Başvurular ÜBYS üzerinden elektronik olarak yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-8.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-21"
     }
   ]
 }

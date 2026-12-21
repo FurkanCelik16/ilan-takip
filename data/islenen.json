@@ -14,6 +14,11 @@
     "neden": "İlanda bilgisayar mühendisliği lisans mezunlarının başvurabileceği herhangi bir mühendislik kadrosu bulunmamaktadır.",
     "tarih": "2026-12-17"
   },
+  "iskur:421krotn": {
+    "durum": "ilgisiz",
+    "neden": "İlan edilen kadrolar temizlik görevlisi ve yönetim bilişim sistemleri mezunu arayan büro personeli pozisyonlarından oluşmaktadır.",
+    "tarih": "2026-12-21"
+  },
   "iskur:dxub2ra1": {
     "durum": "birlestirildi",
     "ilan_id": "2026-12-15-adalet-bakanligi-sozlesmeli-muhendis-yazilim-test-uzmani",
@@ -48,6 +53,11 @@
     "tarih": "2026-12-17",
     "yol": "ham-dedup"
   },
+  "iskur:ogphmgpn": {
+    "durum": "ilgisiz",
+    "neden": "İlanda yer alan kadrolar İş Sağlığı ve Güvenliği Teknikeri, Makine Mühendisi ve Kanal ve Izgara İşçisi pozisyonları için olup Bilgisayar Mühendisliği mezunlarına uygun kadro bulunmamaktadır.",
+    "tarih": "2026-12-21"
+  },
   "iskur:p4gdn3ps": {
     "durum": "birlestirildi",
     "ilan_id": "2026-11-24-rekabet-kurumu-rekabet-uzman-yardimcisi-bilisim",
@@ -70,6 +80,11 @@
     "durum": "ilgisiz",
     "neden": "İlan sadece İnşaat Mühendisliği lisans mezunlarını aramaktadır.",
     "tarih": "2026-12-17"
+  },
+  "iskur:pr5hv5v2": {
+    "durum": "ilgisiz",
+    "neden": "İlan sadece İletişim Fakültelerinin Gazetecilik bölümü mezunlarını kabul etmektedir.",
+    "tarih": "2026-12-21"
   },
   "iskur:q0xlyq35": {
     "durum": "ilgisiz",
@@ -427,5 +442,20 @@
     "durum": "ilgisiz",
     "neden": "İlândaki tüm akademik kadrolar doçent ünvanı veya farklı uzmanlık/bölüm şartı gerektirdiğinden bilgisayar mühendisliği lisans mezunu doğrudan başvuru yapamamaktadır.",
     "tarih": "2026-12-20"
+  },
+  "resmi_gazete:20261221-4-12": {
+    "durum": "ilgisiz",
+    "neden": "İlan ön lisans ve meslek lisesi düzeyinde işçi alımı içermekte olup Bilgisayar Mühendisliği lisans mezunlarına uygun kadro bulunmamaktadır.",
+    "tarih": "2026-12-21"
+  },
+  "resmi_gazete:20261221-4-3": {
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (İZMİR EKONOMİ ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-21"
+  },
+  "resmi_gazete:20261221-4-8": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-21-izmir-demokrasi-universitesi-ogretim-gorevlisi-ub-4-b",
+    "tarih": "2026-12-21"
   }
 }
