@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21",
+  "guncelleme": "2026-12-22",
   "kaynak": "ilanlar.docx",
   "ilanlar": [
     {
@@ -3749,6 +3749,62 @@
       ],
       "otomatik": true,
       "eklenme_tarihi": "2026-12-21"
+    },
+    {
+      "id": "2026-12-22-eskisehir-teknik-universitesi-1-dr-ogretim-uyesi-bilgi-guvenligi-tekno",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Eskişehir Teknik Üniversitesi",
+      "gorev_yeri": "Eskişehir",
+      "unvan": "1. Dr. Öğretim Üyesi, Bilgi Güvenliği Teknolojisi A.B.D. (1)\n2. Doçent, Bilgisayar Bilimleri A.B.D. (1)\n3. Profesör, Bilgisayar Bilimleri A.B.D. (1)\n4. Doçent, Bilgisayar Programcılığı Pr. (1)\n5. Araştırma Görevlisi, Bilgisayar Bilimleri A.B.D. (1)",
+      "adet": 5,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği ve ilgili bilişim/bilgisayar bilimleri alanları",
+      "yayim_tarihi": "2026-12-22",
+      "basvuru_baslangic": null,
+      "basvuru_bitis": "2027-01-06",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": "Araş. Gör. için ALES-SAY ve YDS/YÖKDİL ≥85",
+      "sartlar_ozet": "Araştırma görevlisi kadrosu için en az 85 ALES-SAY ve YDS/YÖKDİL puanı ile 35 yaş altı olma şartı vardır. Öğretim üyesi ve araştırma görevlisi kadroları için ilgili akademik unvan ve tezli yüksek lisans/doktora şartları aranmaktadır. Adaylar şartları uyan kadrolardan yalnızca birine başvurabilir.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-15.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-siirt-universitesi-arastirma-gorevlisi-4-b-1",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Siirt Üniversitesi",
+      "gorev_yeri": "Siirt",
+      "unvan": "Araştırma Görevlisi, 4/B (1)",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zekâ Mühendisliği lisans programları",
+      "yayim_tarihi": "2026-12-22",
+      "basvuru_baslangic": "2026-12-22",
+      "basvuru_bitis": "2027-01-05",
+      "kpss_sarti_var": true,
+      "kpss_puani_min": 70,
+      "kpss_turu": "ALES",
+      "dil_sarti": "Yabancı Dil Sınavı (YDS/ÖSYM eşdeğeri) ≥ 50",
+      "sartlar_ozet": "Bilgisayar, Yazılım veya Yapay Zekâ Mühendisliği lisans mezunu olup ilgili alanda tezli yüksek lisans yapıyor olmak. 35 yaşını doldurmamış olmak ve ALES'ten en az 70 puan almış olmak gerekir.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-17.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-22"
     }
   ]
 }

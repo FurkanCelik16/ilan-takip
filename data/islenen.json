@@ -457,5 +457,35 @@
     "durum": "eklendi",
     "ilan_id": "2026-12-21-izmir-demokrasi-universitesi-ogretim-gorevlisi-ub-4-b",
     "tarih": "2026-12-21"
+  },
+  "resmi_gazete:20261222-4-1": {
+    "durum": "celiski",
+    "neden": "İlan bir personel alımı değil, daha önce yayımlanan bir öğretim elemanı alım ilanının iptal duyurusudur.",
+    "tarih": "2026-12-22"
+  },
+  "resmi_gazete:20261222-4-13": {
+    "durum": "celiski",
+    "neden": "İlandaki kadrolar farklı alanları ve sadece Yazılım Mühendisliği gibi diğer bölümleri kapsamakta olup Bilgisayar Mühendisliği lisans mezunlarının başvurabileceği uygun bir kadro bulunmamaktadır.",
+    "tarih": "2026-12-22"
+  },
+  "resmi_gazete:20261222-4-14": {
+    "durum": "ilgisiz",
+    "neden": "İlanda bilgisayar mühendisliği lisans mezunlarının başvurabileceği herhangi bir kadro bulunmamaktadır.",
+    "tarih": "2026-12-22"
+  },
+  "resmi_gazete:20261222-4-15": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-22-eskisehir-teknik-universitesi-1-dr-ogretim-uyesi-bilgi-guvenligi-tekno",
+    "tarih": "2026-12-22"
+  },
+  "resmi_gazete:20261222-4-16": {
+    "durum": "ilgisiz",
+    "neden": "İlandaki kadrolar Eczacılık, Veterinerlik, Biyoloji, Acil Yardım ve Afet Yönetimi, Kamu Yönetimi veya Yönetim Bilişim Sistemleri mezunlarını aramaktadır; Bilgisayar Mühendisliği mezunları için uygun kadro bulunmamaktadır.",
+    "tarih": "2026-12-22"
+  },
+  "resmi_gazete:20261222-4-17": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-22-siirt-universitesi-arastirma-gorevlisi-4-b-1",
+    "tarih": "2026-12-22"
   }
 }
