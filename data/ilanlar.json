@@ -3805,6 +3805,90 @@
       ],
       "otomatik": true,
       "eklenme_tarihi": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-inegol-belediyesi-personel-hiz-dijital-deneyim-ve-hologram-alanlari-egi",
+      "ana_kategori": "deneyimsiz",
+      "alt_kategori": "1.1. Bakanlıklar, kamu kurumları ve KİT’ler",
+      "kurum": "İnegöl Belediyesi Personel Hizmetleri Ltd. Şti.",
+      "gorev_yeri": "Bursa / İnegöl",
+      "unvan": "Dijital Deneyim ve Hologram Alanları Eğitmeni",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar ve Öğretim Teknolojileri Eğitimi, Bilgisayar Mühendisliği, Yazılım Mühendisliği",
+      "yayim_tarihi": "2026-12-22",
+      "basvuru_baslangic": "2026-12-22",
+      "basvuru_bitis": "2026-12-31",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Adayların 35 yaşından gün almamış olması ve ilgili lisans programlarından mezun olması gereklidir. Başvurular online veya şahsen yapılabilmektedir. KPSS şartı bulunmamaktadır.",
+      "kaynaklar": [
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/5lhhdrkp/bursa-inegoel-belediyesi-personel-hizmetleri-ltd%C5%9Fti-31122026.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-22"
+    },
+    {
+      "id": "2026-12-24-kuzey-anadolu-kalkinma-ajansi-uzman-personel",
+      "ana_kategori": "deneyimsiz",
+      "alt_kategori": "1.3. Kalkınma ajansları",
+      "kurum": "Kuzey Anadolu Kalkınma Ajansı",
+      "gorev_yeri": "Kastamonu, Çankırı, Sinop",
+      "unvan": "Uzman Personel",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Endüstri Mühendisliği, İşletme Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Makine Mühendisliği, Çevre Mühendisliği, İnşaat Mühendisliği, Su Ürünleri Mühendisliği, Orman Endüstrisi Mühendisliği, Orman Mühendisliği, Ziraat Mühendisliği, Jeoloji Mühendisliği",
+      "yayim_tarihi": "2026-12-24",
+      "basvuru_baslangic": "2026-12-24",
+      "basvuru_bitis": "2027-01-14",
+      "kpss_sarti_var": true,
+      "kpss_puani_min": 80,
+      "kpss_turu": "P1, P2, P3",
+      "dil_sarti": "İngilizce YDS/e-YDS en az C düzeyi (70)",
+      "sartlar_ozet": "2025-2026 KPSS P1, P2 veya P3 puan türünden en az 80 puan almak gereklidir. İngilizce dilinden YDS/e-YDS veya dengi sınavdan en az 70 puan (C düzeyi) istenmektedir. Başvurular e-Devlet Kariyer Kapısı üzerinden yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/aowff4xx/kuzka_ilan_metni.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-22"
+    },
+    {
+      "id": "2026-12-21-muttas-mugla-kent-hizmetleri-t-1-yonetim-bilisim-sistemleri-uzmani-1-2",
+      "ana_kategori": "deneyimli",
+      "alt_kategori": "2.7. Bakanlıklar, kamu kurumları ve KİT’ler",
+      "kurum": "Muttaş Muğla Kent Hizmetleri Taşımacılık İnşaat Turizm Ticaret İşletmecilik İletişim Sanayi Ve Ticaret Anonim Şirketi",
+      "gorev_yeri": "Muğla",
+      "unvan": "1. Yönetim Bilişim Sistemleri Uzmanı (1)\n2. Sistem ve Ağ Uzmanı (1)",
+      "adet": 2,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Yönetim Bilişim Sistemleri, Bilgisayar Mühendisliği, Yazılım Mühendisliği ve diğer ilgili lisans programları",
+      "yayim_tarihi": "2026-12-21",
+      "basvuru_baslangic": "2026-12-28",
+      "basvuru_bitis": "2026-12-29",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Muğla ilinde ikamet etmek zorunludur. Sistem ve ağ yönetimi alanında en az 2 yıl deneyim aranmaktadır. Başvurular şahsen yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/yhtl1h11/mu%C4%9Fla-mutta%C5%9F-mu%C4%9Fla-kent-hizmetleri-ta%C5%9F-in%C5%9F-tur-tic-i%C5%9Fl-ilet-san-ve-tic-a%C5%9F-29122026.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-22"
     }
   ]
 }
