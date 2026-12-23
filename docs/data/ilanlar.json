@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-22",
+  "guncelleme": "2026-12-23",
   "kaynak": "ilanlar.docx",
   "ilanlar": [
     {
@@ -3889,6 +3889,34 @@
       ],
       "otomatik": true,
       "eklenme_tarihi": "2026-12-22"
+    },
+    {
+      "id": "2026-12-23-necmettin-erbakan-universitesi-doktor-ogretim-uyesi-4-b-1",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Necmettin Erbakan Üniversitesi",
+      "gorev_yeri": "Konya",
+      "unvan": "Doktor Öğretim Üyesi, 4/B (1)",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "sadece_bm",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği doktora mezuniyeti",
+      "yayim_tarihi": "2026-12-23",
+      "basvuru_baslangic": "2026-12-23",
+      "basvuru_bitis": "2027-01-07",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Bilgisayar Mühendisliği alanında doktora yapmış olmak. İlgili alanda özel çalışma şartlarını sağlamak.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-10.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-23"
     }
   ]
 }

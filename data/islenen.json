@@ -127,6 +127,11 @@
     "neden": "İlanda yer alan pozisyonlar Bilgisayar Mühendisliği mezuniyetini kabul etmemektedir veya farklı alanları şart koşmaktadır.",
     "tarih": "2026-12-17"
   },
+  "iskur:vedj5zaw": {
+    "durum": "ilgisiz",
+    "neden": "İlan edilen kadrolar Bilgisayar Mühendisliği mezuniyet şartı aramamaktadır.",
+    "tarih": "2026-12-23"
+  },
   "iskur:wxucj2fs": {
     "durum": "birlestirildi",
     "ilan_id": "2026-12-04-kuzey-anadolu-kalkinma-ajansi-uzman-personel-muhendislik-grubu",
@@ -507,5 +512,10 @@
     "durum": "eklendi",
     "ilan_id": "2026-12-22-siirt-universitesi-arastirma-gorevlisi-4-b-1",
     "tarih": "2026-12-22"
+  },
+  "resmi_gazete:20261223-4-10": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-23-necmettin-erbakan-universitesi-doktor-ogretim-uyesi-4-b-1",
+    "tarih": "2026-12-23"
   }
 }
