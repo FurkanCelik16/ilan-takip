@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-23",
+  "guncelleme": "2026-12-24",
   "kaynak": "ilanlar.docx",
   "ilanlar": [
     {
@@ -3917,6 +3917,62 @@
       ],
       "otomatik": true,
       "eklenme_tarihi": "2026-12-23"
+    },
+    {
+      "id": "2026-12-24-giresun-universitesi-profesor-bilgisayar-donanimi-anabilim-da",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Giresun Üniversitesi",
+      "gorev_yeri": "Giresun",
+      "unvan": "Profesör (Bilgisayar Donanımı Anabilim Dalı)",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "sadece_bm",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği alanında doçent unvanı almış olmak.",
+      "yayim_tarihi": "2026-12-24",
+      "basvuru_baslangic": "2026-12-24",
+      "basvuru_bitis": "2027-01-08",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Doçentlik unvanını Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği alanında almış olmak gerekir. Kesir dereceli sistemler ve optimizasyon algoritmaları konularında çalışmaları bulunmalıdır. Başvurular şahsen Personel Dairesi Başkanlığına yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-14.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-igdir-universitesi-1-dr-ogretim-uyesi-yazilim-muhendisligi",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Iğdır Üniversitesi",
+      "gorev_yeri": "Iğdır",
+      "unvan": "1. Dr. Öğretim Üyesi, Yazılım Mühendisliği (2)\n2. Dr. Öğretim Üyesi, Yazılım Mühendisliği (4)",
+      "adet": 6,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Yazılım Mühendisliği, Mekatronik Mühendisliği, Bilgisayar Mühendisliği A.B.D'larından birinde doktora yapmış olmak",
+      "yayim_tarihi": "2026-12-24",
+      "basvuru_baslangic": "2026-12-24",
+      "basvuru_bitis": "2027-01-08",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Doktora derecesini Yazılım, Mekatronik veya Bilgisayar Mühendisliği A.B.D.'nda yapmış olmak gereklidir. Başvurular şahsen veya posta ile yapılabilir. Son başvuru tarihi 08.01.2027'dir.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-16.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-24"
     }
   ]
 }

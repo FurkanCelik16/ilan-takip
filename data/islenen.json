@@ -41,6 +41,11 @@
     "tarih": "2026-12-17",
     "yol": "ham-dedup"
   },
+  "iskur:gokl32ob": {
+    "durum": "celiski",
+    "neden": "İlan sadece yazılım mühendisliği bölümü mezunlarını kabul etmektedir, bilgisayar mühendisliği mezunlarını kapsamamaktadır.",
+    "tarih": "2026-12-24"
+  },
   "iskur:i1uf21sk": {
     "durum": "eklendi",
     "ilan_id": "2026-12-18-ezine-22-eylul-destek-turizm-s-bilgi-islem-destek-uzmani",
@@ -51,6 +56,11 @@
     "ilan_id": "2026-11-25-isbak-a-s-ibb-istiraki-ar-ge-uzman-yardimcisi",
     "tarih": "2026-12-17",
     "yol": "url"
+  },
+  "iskur:ikppbygi": {
+    "durum": "ilgisiz",
+    "neden": "İlan sadece belirli İİBF ve diğer sosyal bilimler bölümleri ile Yönetim Bilişim Sistemleri lisans mezunlarını kabul etmekte, Bilgisayar Mühendisliği mezunlarına yer vermemektedir.",
+    "tarih": "2026-12-24"
   },
   "iskur:jtjij2q5": {
     "durum": "ilgisiz",
@@ -517,5 +527,20 @@
     "durum": "eklendi",
     "ilan_id": "2026-12-23-necmettin-erbakan-universitesi-doktor-ogretim-uyesi-4-b-1",
     "tarih": "2026-12-23"
+  },
+  "resmi_gazete:20261224-4-11": {
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (İSTANBUL BEYKENT ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-24"
+  },
+  "resmi_gazete:20261224-4-14": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-24-giresun-universitesi-profesor-bilgisayar-donanimi-anabilim-da",
+    "tarih": "2026-12-24"
+  },
+  "resmi_gazete:20261224-4-16": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-24-igdir-universitesi-1-dr-ogretim-uyesi-yazilim-muhendisligi",
+    "tarih": "2026-12-24"
   }
 }
