@@ -29,6 +29,11 @@
     "ilan_id": "2026-12-24-kuzey-anadolu-kalkinma-ajansi-uzman-personel",
     "tarih": "2026-12-22"
   },
+  "iskur:cjzjgta1": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-24-kusadasi-belediyesi-personel-a-yazilim-muhendisi",
+    "tarih": "2026-12-25"
+  },
   "iskur:dxub2ra1": {
     "durum": "birlestirildi",
     "ilan_id": "2026-12-15-adalet-bakanligi-sozlesmeli-muhendis-yazilim-test-uzmani",
@@ -542,5 +547,45 @@
     "durum": "eklendi",
     "ilan_id": "2026-12-24-igdir-universitesi-1-dr-ogretim-uyesi-yazilim-muhendisligi",
     "tarih": "2026-12-24"
+  },
+  "resmi_gazete:20261225-4-12": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-25-milli-savunma-universitesi-rek-1-arastirma-gorevlisi-hava-harp-okulu-2",
+    "tarih": "2026-12-25"
+  },
+  "resmi_gazete:20261225-4-14": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-25-gebze-teknik-universitesi-doktor-ogretim-uyesi-4-b-1",
+    "tarih": "2026-12-25"
+  },
+  "resmi_gazete:20261225-4-15": {
+    "durum": "ilgisiz",
+    "neden": "İlan edilen tüm akademik kadrolar Ziraat, Tıp, Fen-Edebiyat, İlahiyat ve Meslek Yüksekokullarının ilgili alanlarına yöneliktir ve Bilgisayar Mühendisliği mezunlarının başvurabileceği kadro bulunmamaktadır.",
+    "tarih": "2026-12-25"
+  },
+  "resmi_gazete:20261225-4-16": {
+    "durum": "ilgisiz",
+    "neden": "İlandaki kadrolar Sosyoloji, Gıda Mühendisliği, Optisyenlik, Elektrik-Elektronik Mühendisliği ve Tıp dallarındadır; Bilgisayar Mühendisliği mezunlarının başvurabileceği bir kadro bulunmamaktadır.",
+    "tarih": "2026-12-25"
+  },
+  "resmi_gazete:20261225-4-17": {
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-25"
+  },
+  "resmi_gazete:20261225-4-18": {
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (İSTANBUL KÜLTÜR ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-25"
+  },
+  "resmi_gazete:20261225-4-23": {
+    "durum": "ilgisiz",
+    "neden": "İlan edilen kadrolar Deprem Mühendisliği ile Yönetim Bilişim Sistemleri, Veri Bilimi, Yapay Zeka ve Hesaplamalı Bilimler alanlarında tezli yüksek lisans veya doktora yapmayı şart koşmaktadır.",
+    "tarih": "2026-12-25"
+  },
+  "resmi_gazete:20261225-4-24": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-25-duzce-universitesi-1-arastirma-gorevlisi-bilgisayar-muh-4-b",
+    "tarih": "2026-12-25"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-24",
+  "guncelleme": "2026-12-25",
   "kaynak": "ilanlar.docx",
   "ilanlar": [
     {
@@ -3973,6 +3973,118 @@
       ],
       "otomatik": true,
       "eklenme_tarihi": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-kusadasi-belediyesi-personel-a-yazilim-muhendisi",
+      "ana_kategori": "deneyimli",
+      "alt_kategori": "2.3. Belediye, bağlı kuruluş ve iştirakler",
+      "kurum": "Kuşadası Belediyesi Personel A.Ş.",
+      "gorev_yeri": "Aydın / Kuşadası",
+      "unvan": "Yazılım Mühendisi",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Üniversitelerin Bilgisayar veya Elektronik mühendisliği bölümünden mezun olmak",
+      "yayim_tarihi": "2026-12-24",
+      "basvuru_baslangic": "2026-12-28",
+      "basvuru_bitis": "2026-12-29",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "En az 2 yıl deneyim istenmektedir. Üniversitelerin Bilgisayar veya Elektronik mühendisliği mezunu olmak şarttır. Askerlik ile ilişiği olmayan erkek adaylar başvurabilir.",
+      "kaynaklar": [
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/cjzjgta1/ayd%C4%B1n-ku%C5%9Fadas%C4%B1-belediyesi-personel-a%C5%9F-29122026.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-milli-savunma-universitesi-rek-1-arastirma-gorevlisi-hava-harp-okulu-2",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Milli Savunma Üniversitesi Rektörlüğü",
+      "gorev_yeri": "İstanbul (3), Yalova (1)",
+      "unvan": "1. Araştırma Görevlisi, Hava Harp Okulu (2)\n2. Doktor Öğretim Üyesi, Deniz Astsubay MYO (1)",
+      "adet": 3,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+      "yayim_tarihi": "2026-12-25",
+      "basvuru_baslangic": null,
+      "basvuru_bitis": null,
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": "Yabancı dil sınavından en az 50 puan",
+      "sartlar_ozet": "Lisans mezuniyeti ve ALES en az 70 puan şartı aranır. Araştırma görevlisi kadroları için 01 Ocak 1992 ve sonrası doğumlu olmak gerekir. Başvurular şahsen ilgili dekanlık veya müdürlüğe yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-12.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-gebze-teknik-universitesi-doktor-ogretim-uyesi-4-b-1",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Gebze Teknik Üniversitesi",
+      "gorev_yeri": "Kocaeli",
+      "unvan": "Doktor Öğretim Üyesi, 4/B (1)",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak",
+      "yayim_tarihi": "2026-12-25",
+      "basvuru_baslangic": "2026-12-25",
+      "basvuru_bitis": "2027-01-09",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": "İngilizce ders verebiliyor olmak",
+      "sartlar_ozet": "İlgili mühendislik alanlarında doktora derecesine sahip olmak. İlk 100 içerisindeki üniversitelerden derecesi bulunmak veya en az 1 yıl doktora sonrası araştırmacı olmak. Makine öğrenmesi veya donanım hızlandırmalı yapay zekâ konularında çalışmış olmak.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-14.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-duzce-universitesi-1-arastirma-gorevlisi-bilgisayar-muh-4-b",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Düzce Üniversitesi",
+      "gorev_yeri": "Düzce",
+      "unvan": "1. Araştırma Görevlisi (Bilgisayar Müh.), 4/B (1)\n2. Öğretim Görevlisi (Uygulamalı Birim), 4/B (1)\n3. Doktor Öğretim Üyesi, 4/B (1)",
+      "adet": 3,
+      "adet_belirsiz": false,
+      "havuz_tipi": "sadece_bm",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans mezunu.",
+      "yayim_tarihi": "2026-12-25",
+      "basvuru_baslangic": "2026-12-25",
+      "basvuru_bitis": "2027-01-08",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": "Yabancı Dil ≥50",
+      "sartlar_ozet": "Adaylar sadece tek kadro için başvuru yapabilir. ALES en az 70 ve yabancı dil puanı en az 50 olmalıdır. İlgili lisans mezuniyeti ve ilan şartlarında belirtilen yüksek lisans/doktora şartları aranmaktadır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-24.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-25"
     }
   ]
 }
