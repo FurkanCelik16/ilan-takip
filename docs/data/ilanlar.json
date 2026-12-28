@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-27",
+  "guncelleme": "2026-12-28",
   "kaynak": "ilanlar.docx",
   "ilanlar": [
     {
@@ -4085,6 +4085,62 @@
       ],
       "otomatik": true,
       "eklenme_tarihi": "2026-12-25"
+    },
+    {
+      "id": "2026-12-28-gebze-teknik-universitesi-doktor-ogretim-uyesi",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Gebze Teknik Üniversitesi",
+      "gorev_yeri": "Kocaeli",
+      "unvan": "Doktor Öğretim Üyesi",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği",
+      "yayim_tarihi": "2026-12-28",
+      "basvuru_baslangic": null,
+      "basvuru_bitis": null,
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": "İngilizce ders verebiliyor olmak",
+      "sartlar_ozet": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans ve ilgili alanda doktora mezunu olmak gereklidir. Doktora derecesinin ilk 100'deki bir üniversiteden alınmış olması veya en az 1 yıl doktora sonrası araştırmacı görev yapılmış olması şarttır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-6.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-mersin-universitesi-doktor-ogretim-uyesi-4-b",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Mersin Üniversitesi",
+      "gorev_yeri": "Mersin",
+      "unvan": "Doktor Öğretim Üyesi, 4/B",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "sadece_bm",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği",
+      "yayim_tarihi": "2026-12-28",
+      "basvuru_baslangic": "2026-12-28",
+      "basvuru_bitis": "2027-01-11",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Doktorasını Bilgisayar Mühendisliği alanında yapmış olmak. Meta-sezgisel optimizasyon yöntemleri ile görüntü iyileştirme konusunda çalışmalar yapmış olmak. Başvurular şahsen veya posta ile ilgili birime yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-7.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-28"
     }
   ]
 }

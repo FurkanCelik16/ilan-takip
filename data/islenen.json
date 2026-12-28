@@ -72,6 +72,11 @@
     "neden": "İlanda yer alan kadrolar Makine Mühendisliği, Elektrik Teknisyeni, Garson, İnşaat Mühendisi, Şehir Plancısı ve Mimar alanlarındadır; Bilgisayar Mühendisliği mezunlarının başvurabileceği bir kadro bulunmamaktadır.",
     "tarih": "2026-12-22"
   },
+  "iskur:lpgnqbsg": {
+    "durum": "ilgisiz",
+    "neden": "İlan yalnızca İnşaat Mühendisliği bölümü mezunlarını kabul etmektedir.",
+    "tarih": "2026-12-28"
+  },
   "iskur:mjhdlau5": {
     "durum": "eklendi",
     "ilan_id": "2026-12-17-tarim-ve-orman-bakanligi-doga-1-kidemli-devops-uzmani-ve-sistem-mimari",
@@ -87,6 +92,11 @@
     "durum": "ilgisiz",
     "neden": "İlanda yer alan kadrolar İş Sağlığı ve Güvenliği Teknikeri, Makine Mühendisi ve Kanal ve Izgara İşçisi pozisyonları için olup Bilgisayar Mühendisliği mezunlarına uygun kadro bulunmamaktadır.",
     "tarih": "2026-12-21"
+  },
+  "iskur:op1hu1s2": {
+    "durum": "ilgisiz",
+    "neden": "İlan Video Kurgu, Montaj, Efekt Personeli pozisyonu için olup Bilgisayar Mühendisliği mezuniyet şartı aramamakta ve bu alana yönelik değildir.",
+    "tarih": "2026-12-28"
   },
   "iskur:p4gdn3ps": {
     "durum": "birlestirildi",
@@ -302,6 +312,11 @@
     "ilan_id": "2026-12-17-saglik-bakanligi-saglik-bilgi-1-kidemli-yazilim-uzmani-4-b-4-2-kidemli",
     "tarih": "2026-12-17",
     "yol": "ham-dedup"
+  },
+  "kariyer_kapisi:f1658061-583e-4ea2-afbd-03bf72ae4ed2": {
+    "durum": "ilgisiz",
+    "neden": "İlanda bilgisayar mühendisliği lisans mezunlarının başvurabileceği herhangi bir kadro bulunmamaktadır.",
+    "tarih": "2026-12-28"
   },
   "resmi_gazete:20261211-4-12": {
     "durum": "ilgisiz",
@@ -607,5 +622,25 @@
     "durum": "ilgisiz",
     "neden": "İlan edilen Mimar ve Zabıta Memuru kadroları Bilgisayar Mühendisliği mezunlarını kapsamamaktadır.",
     "tarih": "2026-12-27"
+  },
+  "resmi_gazete:20261228-4-2": {
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (SABANCI ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2026-12-28"
+  },
+  "resmi_gazete:20261228-4-3": {
+    "durum": "ilgisiz",
+    "neden": "İlanda bilgisayar mühendisliği lisans mezunlarının başvurabileceği herhangi bir kadro bulunmamaktadır.",
+    "tarih": "2026-12-28"
+  },
+  "resmi_gazete:20261228-4-6": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-28-gebze-teknik-universitesi-doktor-ogretim-uyesi",
+    "tarih": "2026-12-28"
+  },
+  "resmi_gazete:20261228-4-7": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-28-mersin-universitesi-doktor-ogretim-uyesi-4-b",
+    "tarih": "2026-12-28"
   }
 }
