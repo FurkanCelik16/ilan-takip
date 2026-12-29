@@ -29,6 +29,11 @@
     "ilan_id": "2026-12-24-kuzey-anadolu-kalkinma-ajansi-uzman-personel",
     "tarih": "2026-12-22"
   },
+  "iskur:cdkdx3ri": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-28-sariz-sosyal-yardimlasma-ve-da-1-buro-gorevlisi-daimi-1-2-sosyal-yardim",
+    "tarih": "2026-12-29"
+  },
   "iskur:cjzjgta1": {
     "durum": "eklendi",
     "ilan_id": "2026-12-24-kusadasi-belediyesi-personel-a-yazilim-muhendisi",
@@ -642,5 +647,70 @@
     "durum": "eklendi",
     "ilan_id": "2026-12-28-mersin-universitesi-doktor-ogretim-uyesi-4-b",
     "tarih": "2026-12-28"
+  },
+  "resmi_gazete:20261229-4-10": {
+    "durum": "ilgisiz",
+    "neden": "İlan sadece makine, kimya, inşaat, eğitim, sosyoloji, iktisat, işletme, hukuk, kimya ve fizik alanlarında öğretim üyesi alımı yapmaktadır, bilgisayar mühendisliği kadrosu yoktur.",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-11": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-29-gaziantep-islam-bilim-ve-tekno-1-arastirma-gorevlisi-2026-73-2-ogretim",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-12": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-29-recep-tayyip-erdogan-universit-1-arastirma-gorevlisi-muhendislik-ve-mim",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-13": {
+    "durum": "celiski",
+    "neden": "İlan edilen tüm akademik kadrolar doçentlik, doktora veya belirli alanlarda uzmanlık şartı aramakta olup, Bilgisayar Mühendisliği lisans mezunu doğrudan bu kadrolara başvuramaz.",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-15": {
+    "durum": "hata",
+    "hata": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-16": {
+    "durum": "ilgisiz",
+    "neden": "İlandaki kadroların tümü farklı alanlarda (Edebiyat, Sosyoloji, Tarih, İktisat vb.) özel doktora veya doçentlik şartları istemektedir; Bilgisayar Mühendisliği lisans mezunlarının başvurabileceği uygun bir kadro bulunmamaktadır.",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-17": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-29-akdeniz-universitesi-doktor-ogretim-uyesi",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-18": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-29-aksaray-universitesi-rektorlug-1-docent-yazilim-muhendisligi-1-2-doktor",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-20": {
+    "durum": "ilgisiz",
+    "neden": "İlanda bilgisayar mühendisliği mezunlarının başvurabileceği uygun bir kadro bulunmamaktadır.",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-21": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-29-istanbul-universitesi-1-profesor-bilgisayar-muhendisligi-anabi",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-22": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-29-mus-alparslan-universitesi-1-doktor-ogretim-uyesi-dr-ogr-uyesi-1-2",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-23": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-29-karamanoglu-mehmetbey-universi-1-docent-4-b-2-2-doktor-ogretim-uyesi-4",
+    "tarih": "2026-12-29"
+  },
+  "resmi_gazete:20261229-4-5": {
+    "durum": "ilgisiz",
+    "neden": "İlan yalnızca Çevre Mühendisliği lisans mezunlarını kabul etmektedir.",
+    "tarih": "2026-12-29"
   }
 }

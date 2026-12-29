@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-28",
+  "guncelleme": "2026-12-29",
   "kaynak": "ilanlar.docx",
   "ilanlar": [
     {
@@ -4141,6 +4141,230 @@
       ],
       "otomatik": true,
       "eklenme_tarihi": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-sariz-sosyal-yardimlasma-ve-da-1-buro-gorevlisi-daimi-1-2-sosyal-yardim",
+      "ana_kategori": "deneyimsiz",
+      "alt_kategori": "1.1. Bakanlıklar, kamu kurumları ve KİT’ler",
+      "kurum": "Sarız Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "gorev_yeri": "Kayseri / Sarız (2)",
+      "unvan": "1. Büro Görevlisi, Daimi (1)\n2. Sosyal Yardım ve İnceleme Görevlisi, Daimi (1)",
+      "adet": 2,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Herhangi bir lisans programından mezun olmak.",
+      "yayim_tarihi": "2026-12-28",
+      "basvuru_baslangic": "2026-12-29",
+      "basvuru_bitis": "2027-01-05",
+      "kpss_sarti_var": true,
+      "kpss_puani_min": 60,
+      "kpss_turu": "P3",
+      "dil_sarti": null,
+      "sartlar_ozet": "En az 4 yıllık lisans mezunu olmak ve 2025-2026 KPSS P3 puanından en az 60 almak gerekir. Adayların ilan tarihinden önce en az 6 ay Sarız'da ikamet ediyor olması ve B sınıfı ehliyeti bulunması şarttır.",
+      "kaynaklar": [
+        {
+          "etiket": "İŞKUR",
+          "url": "https://www.iskur.gov.tr/medya/cdkdx3ri/sar%C4%B1z-sydv-ilan%C4%B1.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-gaziantep-islam-bilim-ve-tekno-1-arastirma-gorevlisi-2026-73-2-ogretim",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
+      "gorev_yeri": "Gaziantep",
+      "unvan": "1. Araştırma Görevlisi (2026/73)\n2. Öğretim Görevlisi (Uygulamalı Birim) (2026/77)",
+      "adet": 2,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zeka Mühendisliği lisans mezuniyeti",
+      "yayim_tarihi": "2026-12-29",
+      "basvuru_baslangic": "2026-12-29",
+      "basvuru_bitis": "2027-01-12",
+      "kpss_sarti_var": true,
+      "kpss_puani_min": 70,
+      "kpss_turu": "SAY",
+      "dil_sarti": "En az 50 puan (YDS veya eşdeğeri)",
+      "sartlar_ozet": "ALES en az 70 puan şarttır. Araştırma görevlisi kadrosu için 35 yaşını doldurmamış olmak gerekir. Başvurular online olarak UBYS üzerinden yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-11.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-recep-tayyip-erdogan-universit-1-arastirma-gorevlisi-muhendislik-ve-mim",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Recep Tayyip Erdoğan Üniversitesi",
+      "gorev_yeri": "Rize",
+      "unvan": "1. Araştırma Görevlisi, Mühendislik ve Mimarlık Fakültesi (4)\n2. Doktor Öğretim Üyesi, Bilgisayar ve Bilişim Bilimleri Fakültesi / Mühendislik ve Mimarlık Fakültesi (3)",
+      "adet": 7,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği, Yazılım Mühendisliği ve ilgili mühendislik lisans/lisansüstü programları",
+      "yayim_tarihi": "2026-12-29",
+      "basvuru_baslangic": "2026-12-29",
+      "basvuru_bitis": "2027-01-12",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": "Yabancı Dil Puanı ≥ 50",
+      "sartlar_ozet": "ALES muaf veya en az 70 puan gereklidir. YDS/e-YDS veya eşdeğerinden en az 50 puan aranır. Kadrolara göre tezli yüksek lisans veya doktora öğrencisi/mezunu olma şartı vardır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-12.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-akdeniz-universitesi-doktor-ogretim-uyesi",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Akdeniz Üniversitesi",
+      "gorev_yeri": "Antalya",
+      "unvan": "Doktor Öğretim Üyesi",
+      "adet": 1,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği veya Yapay Zekâ Mühendisliği lisans mezunu olmak.",
+      "yayim_tarihi": "2026-12-29",
+      "basvuru_baslangic": "2026-12-29",
+      "basvuru_bitis": "2027-01-12",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Bilgisayar veya Yapay Zekâ Mühendisliği lisans mezunu olmak. Büyük dil modelleri ve mobil robotik sistemler üzerine çalışmalar yapmış olmak. Başvurular şahsen yapılacaktır, son tarih 12.01.2027 mesai bitimidir.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-17.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-aksaray-universitesi-rektorlug-1-docent-yazilim-muhendisligi-1-2-doktor",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Aksaray Üniversitesi Rektörlüğü",
+      "gorev_yeri": "Aksaray",
+      "unvan": "1. Doçent, Yazılım Mühendisliği (1)\n2. Doktor Öğretim Üyesi, Yazılım Mühendisliği (1)",
+      "adet": 2,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Yazılım mühendisliği veya bilgisayar mühendisliği lisans ve lisansüstü mezunu olmak.",
+      "yayim_tarihi": "2026-12-29",
+      "basvuru_baslangic": "2026-12-29",
+      "basvuru_bitis": "2027-01-14",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Yazılım veya bilgisayar mühendisliği lisans ve lisansüstü mezunu olmak. Başvurular e-Devlet üzerinden çevrim içi yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-18.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-istanbul-universitesi-1-profesor-bilgisayar-muhendisligi-anabi",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "İstanbul Üniversitesi",
+      "gorev_yeri": "İstanbul",
+      "unvan": "1. Profesör (Bilgisayar Mühendisliği Anabilim Dalı)\n2. Doçent (Siber Güvenlik Mühendisliği Anabilim Dalı)",
+      "adet": 2,
+      "adet_belirsiz": false,
+      "havuz_tipi": "ortak_havuz",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği ve ilgili mühendislik/bilim dalları lisans mezuniyeti ile lisansüstü/doktora dereceleri",
+      "yayim_tarihi": "2026-12-29",
+      "basvuru_baslangic": "2026-12-29",
+      "basvuru_bitis": "2027-01-12",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": "İngilizce ders verme yeterliliği",
+      "sartlar_ozet": "Profesör ve Doçent kadroları için ilgili alanlarda lisans ve lisansüstü/doktora eğitimini tamamlamış olmak gereklidir. Başvurular şahsen veya posta yoluyla Rektörlük Personel Daire Başkanlığına yapılacaktır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-21.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-mus-alparslan-universitesi-1-doktor-ogretim-uyesi-dr-ogr-uyesi-1-2",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Muş Alparslan Üniversitesi",
+      "gorev_yeri": "Muş",
+      "unvan": "1. Doktor Öğretim Üyesi, Dr. Öğr. Üyesi (1)\n2. Araştırma Görevlisi, Arş. Gör. (1)",
+      "adet": 2,
+      "adet_belirsiz": false,
+      "havuz_tipi": "sadece_bm",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği (Doktora/Lisans)",
+      "yayim_tarihi": "2026-12-29",
+      "basvuru_baslangic": "2026-12-29",
+      "basvuru_bitis": "2027-01-12",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Doktorasını Bilgisayar Mühendisliği alanında tamamlamış olmak. İlgili ilana göre şahsen veya posta ile başvurulabilir.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-22.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-karamanoglu-mehmetbey-universi-1-docent-4-b-2-2-doktor-ogretim-uyesi-4",
+      "ana_kategori": "yl_akademik",
+      "alt_kategori": "3.2. Devlet üniversitelerinde akademik alımlar",
+      "kurum": "Karamanoğlu Mehmetbey Üniversitesi",
+      "gorev_yeri": "Karaman",
+      "unvan": "1. Doçent, 4/B (2)\n2. Doktor Öğretim Üyesi, 4/B (1)",
+      "adet": 3,
+      "adet_belirsiz": false,
+      "havuz_tipi": "sadece_bm",
+      "mezuniyet_detay": "Bilgisayar Mühendisliği",
+      "yayim_tarihi": "2026-12-29",
+      "basvuru_baslangic": "2026-12-29",
+      "basvuru_bitis": "2027-01-13",
+      "kpss_sarti_var": false,
+      "kpss_puani_min": null,
+      "kpss_turu": null,
+      "dil_sarti": null,
+      "sartlar_ozet": "Adayların 657 sayılı Kanun'un 48. maddesindeki şartları taşıması ve üniversite atanma ölçütlerine uygun olması gerekir. Başvurular ilanın Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün içinde yapılmalıdır. İlgili kadrolar için doçentlik veya doktora unvanı ilgili alanda alınmış olmalıdır.",
+      "kaynaklar": [
+        {
+          "etiket": "Resmî Gazete",
+          "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-23.pdf"
+        }
+      ],
+      "otomatik": true,
+      "eklenme_tarihi": "2026-12-29"
     }
   ]
 }

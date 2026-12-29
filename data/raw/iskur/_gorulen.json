@@ -11,11 +11,23 @@
   "bitis": "2026-12-18",
   "bakildi": "2026-12-17"
  },
+ "02zmbgxn": {
+  "durum": "elendi",
+  "kurum": "Sinop Durağan Sosyal Yardımlaşma ve Dayanışma Vakfı",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
+ },
  "03sfn5jz": {
   "durum": "elendi",
   "kurum": "Çankırı Merkez Sosyal Yardımlaşma ve Dayanışma Vakfı",
   "bitis": "2026-12-25",
   "bakildi": "2026-12-18"
+ },
+ "054dqzaf": {
+  "durum": "elendi",
+  "kurum": "DARICA KENT İNŞ. A.Ş.",
+  "bitis": "2027-01-01",
+  "bakildi": "2026-12-29"
  },
  "05tidsqb": {
   "durum": "elendi",
@@ -317,6 +329,18 @@
   "bitis": "2026-12-20",
   "bakildi": "2026-12-17"
  },
+ "3onebfl5": {
+  "durum": "elendi",
+  "kurum": "Muğla Köyceğiz Belediye Personel Ltd.Şti-05.01.2026",
+  "bitis": "2027-01-05",
+  "bakildi": "2026-12-29"
+ },
+ "3txdzcw4": {
+  "durum": "elendi",
+  "kurum": "Bartın Ulubel İmar İnşaat Kültür Turizm Gıda Sanayi Ve Ticar",
+  "bitis": "2027-01-01",
+  "bakildi": "2026-12-29"
+ },
  "3ulpyj5l": {
   "durum": "elendi",
   "kurum": "Mersin Gülnar Öğretmenevi Akşam Sanat Okulu İktisadi İşletme",
@@ -334,6 +358,12 @@
   "kurum": "İzmir Ödemiş Sosyal Yardımlaşma ve Dayanışma Vakfı",
   "bitis": "2026-12-31",
   "bakildi": "2026-12-24"
+ },
+ "3xujdpjc": {
+  "durum": "elendi",
+  "kurum": "Karaman Belediyesi Ongun İnşaat San. ve Tic. A.Ş.",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
  },
  "42xfi2wr": {
   "durum": "elendi",
@@ -527,11 +557,29 @@
   "bitis": "2026-12-25",
   "bakildi": "2026-12-24"
  },
+ "aknestwk": {
+  "durum": "elendi",
+  "kurum": "KIZILTEPE BELEDİYESİ PERSONEL ANONİM ŞİRKETİ",
+  "bitis": "2026-12-31",
+  "bakildi": "2026-12-29"
+ },
  "aoghb0h0": {
   "durum": "elendi",
   "kurum": "Sakarya Karapürçek İlçesi Sosyal Yardımlaşma ve Dayanışma Va",
   "bitis": "2026-12-23",
   "bakildi": "2026-12-22"
+ },
+ "ar1bpjrc": {
+  "durum": "elendi",
+  "kurum": "Uzundere Sosyal Yardımlaşma ve Dayanışma Vakfı (Temizlik Gör",
+  "bitis": "2026-12-31",
+  "bakildi": "2026-12-29"
+ },
+ "arhpazqn": {
+  "durum": "elendi",
+  "kurum": "Aydın Bozdoğan Sosyal Yardımlaşma ve Dayanışma Vakfı 04.01.2",
+  "bitis": "2027-01-04",
+  "bakildi": "2026-12-29"
  },
  "as4ahtl4": {
   "durum": "elendi",
@@ -707,6 +755,12 @@
   "bitis": "2026-12-20",
   "bakildi": "2026-12-17"
  },
+ "cvchfu5f": {
+  "durum": "elendi",
+  "kurum": "Han Belediyesi Personel Limited Şirketi 04/01/2027",
+  "bitis": "2027-01-05",
+  "bakildi": "2026-12-29"
+ },
  "cwjbvfps": {
   "durum": "elendi",
   "kurum": "ESPARK ESKİŞEHİR PARK BAHÇE PEYZAJ TEMİZLİK A.Ş. 17.12.2026",
@@ -724,6 +778,12 @@
   "kurum": "İsper İstanbul Personel Yönetim A.Ş.",
   "bitis": "2026-12-19",
   "bakildi": "2026-12-17"
+ },
+ "d05lable": {
+  "durum": "elendi",
+  "kurum": "Çanakkale Çan SYDV Başkanlığı",
+  "bitis": "2026-12-31",
+  "bakildi": "2026-12-29"
  },
  "d0qldmvj": {
   "durum": "elendi",
@@ -791,6 +851,12 @@
   "bitis": "2026-12-27",
   "bakildi": "2026-12-21"
  },
+ "e0onfmzs": {
+  "durum": "elendi",
+  "kurum": "BURSA MUDAŞ SAĞLIK EĞİTİM TURİZM ULAŞIM GIDA SANAYİ VE TİCAR",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
+ },
  "e2ojatts": {
   "durum": "elendi",
   "kurum": "Hatay Yayladağı Sosyal Yardımlaşma ve Dayanışma Vakfı",
@@ -833,6 +899,12 @@
   "bitis": "2026-12-29",
   "bakildi": "2026-12-25"
  },
+ "eukb4fwo": {
+  "durum": "elendi",
+  "kurum": "Aydın Karpuzlu Sosyal Yardımlaşma ve Dayanışma Vakfı 08.01.2",
+  "bitis": "2027-01-08",
+  "bakildi": "2026-12-29"
+ },
  "ewhpiagm": {
   "durum": "elendi",
   "kurum": "İsper İstanbul Personel Yönetim A.Ş.",
@@ -874,6 +946,12 @@
   "kurum": "Bursa Belkar Tem.Tur.Akar.Nak.Tar.İnş.Org.San.ve Tic.Ltd.Şti",
   "bitis": "2026-12-23",
   "bakildi": "2026-12-21"
+ },
+ "fb5p5roh": {
+  "durum": "elendi",
+  "kurum": "Kayseri İncesu İmar Eğitim Kültür İletişim Sanat Sağlık Spor",
+  "bitis": "2026-12-29",
+  "bakildi": "2026-12-29"
  },
  "fd2ekkmc": {
   "durum": "elendi",
@@ -1091,6 +1169,12 @@
   "bitis": "2026-12-25",
   "bakildi": "2026-12-21"
  },
+ "hh4lzsrb": {
+  "durum": "elendi",
+  "kurum": "Çanakkale Eceabat Belediyesi Taş. Haf. Pet. Ene. Dem. Çel. E",
+  "bitis": "2026-12-31",
+  "bakildi": "2026-12-29"
+ },
  "hmbhugqd": {
   "durum": "elendi",
   "kurum": "Evren Sosyal Yardımlaşma Vakfı",
@@ -1108,6 +1192,18 @@
   "kurum": "Çanakkale Ayvacık Belediyesi Pers. Ltd. Şti.",
   "bitis": "2026-12-25",
   "bakildi": "2026-12-23"
+ },
+ "hwnf2rtz": {
+  "durum": "elendi",
+  "kurum": "Tekirdağ Şarköy Belediyesi Personel Ltd. Şti. 29.12.2026",
+  "bitis": "2026-12-29",
+  "bakildi": "2026-12-29"
+ },
+ "i0gjcu1e": {
+  "durum": "elendi",
+  "kurum": "Tekirdağ Muratlı Belediyesi Personel Ltd. Şti. 05.01.2027",
+  "bitis": "2027-01-05",
+  "bakildi": "2026-12-29"
  },
  "i43lfreq": {
   "durum": "elendi",
@@ -1187,6 +1283,12 @@
   "bitis": "2026-12-28",
   "bakildi": "2026-12-23"
  },
+ "j1wl3nm4": {
+  "durum": "elendi",
+  "kurum": "ANTALYA INSAN KAYNAKLARI A.Ş.",
+  "bitis": "2027-01-08",
+  "bakildi": "2026-12-29"
+ },
  "j3elwopf": {
   "durum": "elendi",
   "kurum": "Afyonkarahisar Sinanpaşa Sosyal Yardımlaşma ve Dayanışma Vak",
@@ -1217,11 +1319,23 @@
   "bitis": "2026-12-30",
   "bakildi": "2026-12-23"
  },
+ "jithpt0q": {
+  "durum": "elendi",
+  "kurum": "YIĞILCA KAYMAKAMLIĞI KÖYLERE HİZMET GÖTÜRME BİRLİĞİ BAŞKANLI",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
+ },
  "jjjngp0a": {
   "durum": "elendi",
   "kurum": "Kahramanmaraş Afşin Belediyesi Personel Hizmetleri Ltd. Şti.",
   "bitis": "2026-12-24",
   "bakildi": "2026-12-24"
+ },
+ "jkbeqeka": {
+  "durum": "elendi",
+  "kurum": "İstanbul Personel Yönetim A.Ş. (İSPER A.Ş.)",
+  "bitis": "2026-12-31",
+  "bakildi": "2026-12-29"
  },
  "jluipvg3": {
   "durum": "elendi",
@@ -1301,11 +1415,23 @@
   "bitis": "2026-12-19",
   "bakildi": "2026-12-17"
  },
+ "kkoh5wpq": {
+  "durum": "elendi",
+  "kurum": "Yalova Sosyal Esenlik Sağ. Hiz. Yat. ve İşl. San. ve Tic. A.",
+  "bitis": "2026-12-31",
+  "bakildi": "2026-12-29"
+ },
  "knwfups1": {
   "durum": "elendi",
   "kurum": "Kayseri İncesu SYDV İlanı",
   "bitis": "2026-12-25",
   "bakildi": "2026-12-21"
+ },
+ "kodlu4k4": {
+  "durum": "elendi",
+  "kurum": "BEYKOZ TURİSTİK İŞLETMELERİ PAZAR. VE TİC. SAN. A.Ş.",
+  "bitis": "2026-12-29",
+  "bakildi": "2026-12-29"
  },
  "krlmtx0q": {
   "durum": "elendi",
@@ -1450,6 +1576,12 @@
   "kurum": "Mersin Büyükşehir Kültür Sanat Bilim Ulaştırma Ticaret ve Sa",
   "bitis": "2026-12-18",
   "bakildi": "2026-12-17"
+ },
+ "mfflgcuz": {
+  "durum": "elendi",
+  "kurum": "ESKER İNŞAAT TAAHHÜT ENERJİ ÜRETİM GIDA VE DERİ MAMULLERİ SA",
+  "bitis": "2026-12-29",
+  "bakildi": "2026-12-29"
  },
  "mhipipa4": {
   "durum": "elendi",
@@ -1649,11 +1781,23 @@
   "bitis": "2026-12-23",
   "bakildi": "2026-12-22"
  },
+ "oqkasv1l": {
+  "durum": "elendi",
+  "kurum": "Batman Öğretmen Evi ve Akşam Sanat Okulu İktisadi İşletmesi",
+  "bitis": "2026-12-31",
+  "bakildi": "2026-12-29"
+ },
  "ot3prrvn": {
   "durum": "elendi",
   "kurum": "Ulubey Sosyal Yardımlaşma ve Dayanışma Vakfı (28/12/2026)",
   "bitis": "2026-12-28",
   "bakildi": "2026-12-24"
+ },
+ "oyniqjvr": {
+  "durum": "elendi",
+  "kurum": "Rize Yamantürk Öğretmenevi ve Akşam Sanat Okulu Müdürlüğü İk",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
  },
  "p2ipiflb": {
   "durum": "elendi",
@@ -1714,6 +1858,12 @@
   "kurum": "Afyonkarahisar Sultandağı Sosyal Yardımlaşma ve Dayanışma Va",
   "bitis": "2027-01-01",
   "bakildi": "2026-12-25"
+ },
+ "pthm1xfn": {
+  "durum": "elendi",
+  "kurum": "KARİYER ORGANİZASYON İNSAN KAYNAKLARI TOPLU ULAŞIM İNŞAAT TA",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
  },
  "pu3h2bgj": {
   "durum": "elendi",
@@ -1865,6 +2015,12 @@
   "bitis": "2026-12-31",
   "bakildi": "2026-12-28"
  },
+ "rkvd3sr1": {
+  "durum": "elendi",
+  "kurum": "Bursa Belkar Tem.Tur.Akar.Nak.Tar.İnş.Org.San.ve Tic.Ltd.Şti",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
+ },
  "rkxo2gow": {
   "durum": "elendi",
   "kurum": "Eskişehir ESTRAM Hafif Raylı Sis.Ulş.San.Tic.A.Ş. 30.12.2026",
@@ -1913,6 +2069,12 @@
   "bitis": "2026-12-19",
   "bakildi": "2026-12-17"
  },
+ "s0gfwhjp": {
+  "durum": "elendi",
+  "kurum": "Sariyahşi Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı",
+  "bitis": "2027-01-07",
+  "bakildi": "2026-12-29"
+ },
  "s0ind3po": {
   "durum": "elendi",
   "kurum": "MERSİN İL SAĞLIK MÜDÜRLÜĞÜ YEMEKHANE İŞLETMESİ",
@@ -1924,6 +2086,12 @@
   "kurum": "Osmaniye Hasanbeyli Sosyal Yardımlaşma ve Dayanışma Vakfı Ba",
   "bitis": "2026-12-30",
   "bakildi": "2026-12-25"
+ },
+ "sbebwwt2": {
+  "durum": "elendi",
+  "kurum": "Oltu Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı (Temiz",
+  "bitis": "2027-01-08",
+  "bakildi": "2026-12-29"
  },
  "sbwnvuva": {
   "durum": "elendi",
@@ -1954,6 +2122,12 @@
   "kurum": "TÜRKİYE BELEDİYELER BİRLİĞİ BAŞKANLIĞI",
   "bitis": "2026-12-17",
   "bakildi": "2026-12-17"
+ },
+ "sf4p44bm": {
+  "durum": "elendi",
+  "kurum": "Tekirdağ Ergene Sosyal Yardımlaşma ve Dayanışma Vakfı 30.12.",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
  },
  "spdhmvyd": {
   "durum": "elendi",
@@ -2045,6 +2219,12 @@
   "bitis": "2026-12-28",
   "bakildi": "2026-12-18"
  },
+ "tujchywu": {
+  "durum": "elendi",
+  "kurum": "Solhan Sosyal Yardımlaşma ve Dayanışma Vakfı Müdürlüğü",
+  "bitis": "2027-01-04",
+  "bakildi": "2026-12-29"
+ },
  "tvudmret": {
   "durum": "elendi",
   "kurum": "YENİ ADANA İMAR İNŞ. TİC. A.Ş.",
@@ -2087,6 +2267,12 @@
   "bitis": "2026-12-24",
   "bakildi": "2026-12-24"
  },
+ "u4slw35u": {
+  "durum": "elendi",
+  "kurum": "Sakarya Karapürçek İlçesi Sosyal Yardımlaşma ve Dayanışma Va",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
+ },
  "uakh4vs1": {
   "durum": "elendi",
   "kurum": "Karabük Belediyesi Ulaşım A.Ş",
@@ -2099,6 +2285,12 @@
   "bitis": "2027-01-08",
   "bakildi": "2026-12-25"
  },
+ "udvcg1nj": {
+  "durum": "elendi",
+  "kurum": "Sakarya- Sapanca Sosyal Yardımlaşma ve Dayanışma Vakfı-30.12",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
+ },
  "ueanmlu0": {
   "durum": "elendi",
   "kurum": "Metropol İmar A.Ş.",
@@ -2110,6 +2302,12 @@
   "kurum": "Sarıyahşi Sosyal Yardımlaşma ve Dayanışma Vakfı Müdürlüğü 28",
   "bitis": "2026-12-28",
   "bakildi": "2026-12-24"
+ },
+ "ufzjrcrt": {
+  "durum": "elendi",
+  "kurum": "Sakarya- Karapürçek İlçesi Sosyal Yardımlaşma ve Dayanışma V",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
  },
  "ujift1tr": {
   "durum": "elendi",
@@ -2146,6 +2344,12 @@
   "kurum": "Gümüşgöze Belediyesi GÜMÜŞBEL Personel Ltd. Şti.",
   "bitis": "2026-12-31",
   "bakildi": "2026-12-25"
+ },
+ "up4gg0ui": {
+  "durum": "elendi",
+  "kurum": "İSKENDERUN KENT HİZMETLERİ ANONİM ŞİRKETİ",
+  "bitis": "2026-12-30",
+  "bakildi": "2026-12-29"
  },
  "utchs2dq": {
   "durum": "elendi",
@@ -2495,6 +2699,12 @@
   "bitis": "2027-07-23",
   "bakildi": "2026-12-17"
  },
+ "yywimz0d": {
+  "durum": "elendi",
+  "kurum": "Bolu Dörtdivan Sosyal Yardımlaşma ve Dayanışma Vakfı 04.01.2",
+  "bitis": "2027-01-04",
+  "bakildi": "2026-12-29"
+ },
  "z4mny453": {
   "durum": "elendi",
   "kurum": "İzmir Dikili Jeotermal Gıda Turizm Tekstil Ticaret ve Sanayi",
@@ -2518,6 +2728,12 @@
   "kurum": "Bilecik Osmaneli Sosyal Yardımlaşma ve Dayanışma Vakfı Temiz",
   "bitis": "2026-12-29",
   "bakildi": "2026-12-17"
+ },
+ "zlmk0bhz": {
+  "durum": "elendi",
+  "kurum": "Kiraz Sosyal Yardımlaşma ve Dayanışma Vakfı",
+  "bitis": "2027-01-08",
+  "bakildi": "2026-12-29"
  },
  "znrhwl3z": {
   "durum": "elendi",
