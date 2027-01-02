@@ -189,6 +189,11 @@
     "tarih": "2026-12-17",
     "yol": "url"
   },
+  "kariyer_kapisi:0d6ab5f4-7e97-4d13-8b22-227d6252c875": {
+    "durum": "ilgisiz",
+    "neden": "İlan sadece Bilgisayar Programcılığı ön lisans mezunlarını aramaktadır, bilgisayar mühendisliği lisans mezunları başvuramaz.",
+    "tarih": "2027-01-02"
+  },
   "kariyer_kapisi:0e649e12-a1b8-4d2f-a855-540f983ac98e": {
     "durum": "birlestirildi",
     "ilan_id": "2026-11-26-turkiye-su-enstitusu-suen-muhendis-bilgisayar-muhendisi",
@@ -211,6 +216,12 @@
     "durum": "eklendi",
     "ilan_id": "2026-12-15-adalet-bakanligi-sozlesmeli-bilisim-personeli",
     "tarih": "2026-12-17"
+  },
+  "kariyer_kapisi:394f4df5-96f1-4f93-98af-b68fbeb1f0cd": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-30-turk-patent-ve-marka-kurumu-sinai-mulkiyet-uzman-yardimcisi-gih-7",
+    "tarih": "2027-01-02",
+    "yol": "ham-dedup"
   },
   "kariyer_kapisi:4090b0da-b407-421a-945e-53d9400f3571": {
     "durum": "birlestirildi",
@@ -279,6 +290,12 @@
     "neden": "İlanda ilgili bölümlerin adları metin içinde verilmemiş olup bağlantılı tablolar üzerinden yönlendirme yapıldığı ve Bilgisayar Mühendisliği şartı net olarak belirtilmediği için değerlendirilememiştir.",
     "tarih": "2026-12-17"
   },
+  "kariyer_kapisi:78105b9d-f548-4dde-bf4d-d7e591f7a8d2": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-30-guney-ege-kalkinma-ajansi-uzman-personel",
+    "tarih": "2027-01-02",
+    "yol": "ham-dedup"
+  },
   "kariyer_kapisi:7cc8cb95-4799-4879-a104-8362bf62ca4d": {
     "durum": "birlestirildi",
     "ilan_id": "2026-11-30-turk-alman-universitesi-kidemli-ag-ve-guvenlik-1-yazilim-2-siste",
@@ -312,11 +329,21 @@
     "tarih": "2026-12-17",
     "yol": "ham-dedup"
   },
+  "kariyer_kapisi:c343b0ef-23fa-488f-955f-1c27b53bf6cd": {
+    "durum": "ilgisiz",
+    "neden": "İlan edilen uzman yardımcılığı kadroları Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler, Elektrik-Elektronik, Elektrik, Elektronik ve Makina Mühendisliği bölümlerini kapsamakta olup Bilgisayar Mühendisliği mezunları için ayrılmış kadro bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
   "kariyer_kapisi:cf61ced7-43f8-45d4-ba72-ba73e2a2327e": {
     "durum": "birlestirildi",
     "ilan_id": "2026-12-17-saglik-bakanligi-saglik-bilgi-1-kidemli-yazilim-uzmani-4-b-4-2-kidemli",
     "tarih": "2026-12-17",
     "yol": "ham-dedup"
+  },
+  "kariyer_kapisi:eed1c3f8-43dd-477d-855c-6f6df55e0e2c": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-30-izmir-demokrasi-universitesi-r-1-muhendis-bilgisayar-4-b-1",
+    "tarih": "2027-01-02"
   },
   "kariyer_kapisi:f1658061-583e-4ea2-afbd-03bf72ae4ed2": {
     "durum": "ilgisiz",
@@ -917,5 +944,401 @@
     "durum": "eklendi",
     "ilan_id": "2026-12-30-yildiz-teknik-universitesi-1-arastirma-gorevlisi-4-b-1-2-arastirma",
     "tarih": "2026-12-30"
+  },
+  "resmi_gazete:20261231-4-10": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-afyon-kocatepe-universitesi-arastirma-gorevlisi",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-100": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-van-yuzuncu-yil-universitesi-1-arastirma-gorevlisi-muh-fak-bilgisayar",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-101": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-yildiz-teknik-universitesi-docent-elektrik-elektronik-fakultesi-bil",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-102": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-yalova-universitesi-1-doktor-ogretim-uyesi-bilgisayar-muhend",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-103": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-yozgat-bozok-universitesi-1-ogr-gor-ders-verecek-5-2-2-arastirma-g",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-104": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-zonguldak-bulent-ecevit-univer-ogretim-gorevlisi",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-11": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-adiyaman-universitesi-doktor-ogretim-uyesi-bilgisayar-donanimi",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-12": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-ankara-universitesi-1-dr-ogr-uyesi-yazilim-muhendisligi-ad-2",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-13": {
+    "durum": "celiski",
+    "neden": "İlan edilen akademik kadrolar ya doktor öğretim üyesi, doçent, profesör unvanları için spesifik uzmanlıklar ve doçentlikler gerektirmekte ya da araştırma görevlisi/öğretim görevlisi kadroları ilgili diğer bölümleri (Diş Hekimliği, İlahiyat, Hukuk vb.) veya tezli yüksek lisans şartlarını hedeflemektedir.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-14": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-akdeniz-universitesi-ogretim-gorevlisi-uygulamali-birim-4-b-1",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-15": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-aksaray-universitesi-arastirma-gorevlisi-50-d-3",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-16": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-aydin-adnan-menderes-universit-1-ogretim-gorevlisi-uygulamali-birim-4-b",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-17": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-ataturk-universitesi-1-ogr-gor-uygulamali-birim-4-b-1-2-ars-g",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-20": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-balikesir-universitesi-1-docent-muhendislik-fakultesi-1-2-dokto",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-21": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-bingol-universitesi-ogretim-gorevlisi-uygulamali-birim-4-b-1",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-22": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-bandirma-onyedi-eylul-universi-1-arastirma-gorevlisi-50-d-3",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-23": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-batman-universitesi-arastirma-gorevlisi",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-24": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-bartin-universitesi-1-ogretim-gorevlisi-ders-verecek-4-b-1-2",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-26": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-burdur-mehmet-akif-ersoy-unive-1-arastirma-gorevlisi-4-b-1-2-ogr-gor-de",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-27": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-bursa-uludag-universitesi-1-ogretim-gorevlisi-uygulamali-birim-5-b",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-28": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-ankara-sosyal-bilimler-univers-ogretim-gorevlisi-uygulamali-birim",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-29": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-bitlis-eren-universitesi-docent-muhendislik-mimarlik-fakultesi",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-3": {
+    "durum": "ilgisiz",
+    "neden": "İlanda Bilgisayar Mühendisliği mezunlarının başvurabileceği herhangi bir kadro bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-30": {
+    "durum": "celiski",
+    "neden": "İlanda bilgisayar mühendisliği lisans mezunlarının doğrudan başvurabileceği veya eşdeğer sayıldığı herhangi bir ilgili kadro bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-31": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-cankiri-karatekin-universitesi-ogretim-gorevlisi-uygulamali-birim-3-2",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-32": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-cukurova-universitesi-ogretim-gorevlisi-ders-verecek",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-33": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-dicle-universitesi-1-ogretim-gorevlisi-ders-verecek-4-b-1-2",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-36": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-eskisehir-osmangazi-universite-1-ogretim-gorevlisi-4-b-2-2-arastirma-go",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-37": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-erciyes-universitesi-rektorlug-1-dr-ogr-uyesi-2037-2-docent-2071-2074",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-38": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-gazi-universitesi-1-profesor-muhendislik-fakultesi-bilgisa",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-39": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-gaziantep-islam-bilim-ve-tekno-1-arastirma-gorevlisi-bilgisayar-bilimle",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-40": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-giresun-universitesi-profesor-veri-bilimi-ve-analitigi-bolumu",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-41": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-gumushane-universitesi-ogretim-gorevlisi",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-42": {
+    "durum": "ilgisiz",
+    "neden": "İlan edilen akademik kadrolar Diş Hekimliği, Makine Mühendisliği, Endüstri Mühendisliği ve Tıp fakültelerini kapsamaktadır; Bilgisayar Mühendisliği mezunları için başvuruya uygun kadro bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-44": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-hakkari-universitesi-ogretim-gorevlisi-ders-verecek-4-b-1",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-46": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-hitit-universitesi-1-arastirma-gorevlisi-4-b-2-2-ogretim-go",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-47": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-isparta-uygulamali-bilimler-un-1-profesor-1-2-docent-9-3-ogretim-gorevl",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-50": {
+    "durum": "birlestirildi",
+    "ilan_id": "2026-12-30-izmir-demokrasi-universitesi-r-1-muhendis-bilgisayar-4-b-1",
+    "tarih": "2027-01-02",
+    "yol": "dedup"
+  },
+  "resmi_gazete:20261231-4-51": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-izmir-katip-celebi-universites-arastirma-gorevlisi",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-52": {
+    "durum": "ilgisiz",
+    "neden": "İzmir Bakırçay Üniversitesi akademik kadro ilanında Bilgisayar Mühendisliği lisans mezunlarının başvurabileceği herhangi bir kadro bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-53": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-izmir-yuksek-teknoloji-enstitu-docent-bilgisayar-muhendisligi-4-b-1",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-54": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-istanbul-universitesi-cerrahpa-1-doktor-ogretim-uyesi-siber-guvenlik-26",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-55": {
+    "durum": "ilgisiz",
+    "neden": "İlândaki kadroların hiçbiri Bilgisayar Mühendisliği lisans mezuniyetini veya ilgili alanları kapsamamakta, başka uzmanlık ve disiplinleri şart koşmaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-56": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-istanbul-teknik-universitesi-1-docent-bilgisayar-muhendisligi-4-b-2-2",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-57": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-istiklal-bilim-ve-teknoloji-un-ogretim-gorevlisi-uygulamali-birim-4-b",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-58": {
+    "durum": "ilgisiz",
+    "neden": "İlandaki kadrolar Makine, İnşaat, Sağlık, İlahiyat, Diş Hekimliği, Ziraat, Tarih ve diğer spesifik alanları şart koştuğundan Bilgisayar Mühendisliği mezunları için uygun kadro bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-59": {
+    "durum": "ilgisiz",
+    "neden": "İlan veterinerlik, makine mühendisliği, sosyoloji, okul öncesi, dinler tarihi ve kamu hukuku alanlarında akademik kadro alımı içermekte olup Bilgisayar Mühendisliği lisans mezunlarının başvurabileceği uygun bir kadro bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-60": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-kahramanmaras-sutcu-imam-unive-1-dr-ogr-uyesi-muh-ve-mim-fak-bilgisayar",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-61": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-kirklareli-universitesi-rektor-ogretim-gorevlisi-uygulamali-birim",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-62": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-kilis-7-aralik-universitesi-ogretim-gorevlisi-uygulamali-birim-4-b",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-63": {
+    "durum": "ilgisiz",
+    "neden": "İlan edilen tüm kadrolar tıp, diş hekimliği, hemşirelik, spor bilimleri ve ilgili spesifik akademik alanlardadır; Bilgisayar Mühendisliği mezunlarının başvurabileceği bir kadro bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-64": {
+    "durum": "ilgisiz",
+    "neden": "İlanda bilgisayar mühendisliği mezunlarının başvurabileceği herhangi bir akademik veya öğretim elemanı kadrosu bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-66": {
+    "durum": "ilgisiz",
+    "neden": "İlandaki kadrolar Makine Mühendisliği ve diğer spesifik alanları (İnşaat, Su Ürünleri, Tıp) gerektirdiğinden Bilgisayar Mühendisliği mezunları başvuramaz.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-68": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-kutahya-dumlupinar-universites-1-doktor-ogretim-uyesi-4-b-3-2-ogretim-g",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-69": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-kocaeli-universitesi-1-profesor-muhendislik-fakultesi-yazilim",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-71": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-mardin-artuklu-universitesi-ogr-gor-ders-verecek-4-b-1",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-72": {
+    "durum": "ilgisiz",
+    "neden": "İlandaki kadrolar coğrafya, Türk dili, hemşirelik, tarih, mühendisliğin diğer alanları gibi farklı branşları şart koştuğundan Bilgisayar Mühendisliği mezunları başvuramaz.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-73": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-mimar-sinan-guzel-sanatlar-uni-arastirma-gorevlisi-50-d-1",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-74": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-malatya-turgut-ozal-universite-1-arastirma-gorevlisi-50-d-1-2-docent-1",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-75": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-manisa-celal-bayar-universites-1-doktor-ogretim-uyesi-bilgisayar-donani",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-76": {
+    "durum": "ilgisiz",
+    "neden": "İlandaki kadrolar Elektrik-Elektronik Mühendisliği, İnşaat Mühendisliği, Tıp ve İlahiyat alanlarındadır, bilgisayar mühendisliği lisans mezunları için başvuruya uygun kadro bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-77": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-nevsehir-haci-bektas-veli-univ-1-doktor-ogretim-uyesi-1-2-ogretim-gorev",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-78": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-nigde-omer-halisdemir-universi-1-doktor-ogretim-uyesi-4-b-1-2-arastirma",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-79": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-orta-dogu-teknik-universitesi-arastirma-gorevlisi-2547-s-50-d",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-8": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-amasya-universitesi-1-doktor-ogretim-uyesi-4-b-1-2-ogretim-g",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-80": {
+    "durum": "ilgisiz",
+    "neden": "İlanda yer alan tüm kadrolar diş hekimliği, ziraat, tıp, edebiyat, eğitim ve iktisat gibi farklı alanlara yönelik olup Bilgisayar Mühendisliği mezunlarının başvurabileceği herhangi bir kontenjan bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-81": {
+    "durum": "ilgisiz",
+    "neden": "vakıf üniversitesi (OSTİM TEKNİK ÜNİVERSİTESİ, YÖK listesi)",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-87": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-sivas-cumhuriyet-universitesi-1-arastirma-gorevlisi-yazilim-muhendisli",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-88": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-sivas-bilim-ve-teknoloji-unive-1-docent-bilgisayar-bilimleri-3-1-2-doce",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-89": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-sakarya-universitesi-1-doktor-ogretim-uyesi-2547-s-k-2-docent",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-9": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-adana-alparslan-turkes-bilim-v-1-doktor-ogretim-uyesi-yazilim-muhendisl",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-90": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-sinop-universitesi-rektorlugu-ogretim-gorevlisi-uygulamali-birim",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-93": {
+    "durum": "ilgisiz",
+    "neden": "İlanda bilgisayar mühendisliği mezunlarının başvurabileceği herhangi bir kadro bulunmamaktadır.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-94": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-trakya-universitesi-arastirma-gorevlisi",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-95": {
+    "durum": "ilgisiz",
+    "neden": "İlanda yer alan tüm araştırma görevlisi kadroları hukuk, siyaset bilimi, edebiyat, endüstri mühendisliği, mekanatronik mühendisliği gibi farklı bölümleri şart koştuğu için Bilgisayar Mühendisliği mezunları başvuramaz.",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-96": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-trabzon-universitesi-1-doktor-ogretim-uyesi-4-b-3-2-ogretim-g",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-97": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-tekirdag-namik-kemal-universit-1-doktor-ogretim-uyesi-elektronik-teknol",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20261231-4-99": {
+    "durum": "eklendi",
+    "ilan_id": "2026-12-31-tokat-gaziosmanpasa-universite-1-ogretim-gorevlisi-uygulamali-birim-4-b",
+    "tarih": "2027-01-02"
+  },
+  "resmi_gazete:20270102-4-4": {
+    "durum": "ilgisiz",
+    "neden": "İlan personel alımı değil, ihalelerden yasaklama kararı duyurusudur.",
+    "tarih": "2027-01-02"
   }
 }
